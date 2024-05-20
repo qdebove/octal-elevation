@@ -8,8 +8,8 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      backgroundSize: {
-        "auto-100": "auto 100%",
+      fontFamily: {
+        cormorant: ['"Cormorant Garamond"', 'serif'],
       },
     },
   },
