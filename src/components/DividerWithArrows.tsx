@@ -16,7 +16,7 @@ const DividerWithArrows: React.FC = () => (
       </defs>
       <line className='md:hidden' x1="0%" y1="25" x2="100%" y2="25" stroke="#000" stroke-width="2" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
       <line className='hidden md:block' x1="50%" y1="0%" x2="50%" y2="100%" stroke="#000" stroke-width="2" marker-start="url(#arrow-start)" marker-end="url(#arrow-end-2)"/>
-    </svg> 
+    </svg>
   </div>
 );
 
