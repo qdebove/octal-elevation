@@ -9,19 +9,21 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        cormorant: ['"Cormorant Garamond"', 'serif'],
+        cormorant: ['"Cormorant Garamond"', "serif"],
       },
       colors: {
         defaultBackground: "#fffbf3",
         secondBackground: "#fff3da",
         button: "#5b6b4d",
-        buttonHover: "#49563e"
+        buttonHover: "#49563e",
+        footer: "#5b6b4d",
+        selected: "#bdc8b3",
       },
       textColor: {
         title: "#5c655a",
         subTitle: "#a08d77",
         text: "#75736b",
-        background: "#fffbf3"
+        background: "#fffbf3",
       },
     },
   },
