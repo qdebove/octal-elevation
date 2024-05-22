@@ -1,10 +1,11 @@
 import DiscoverMore from "@/components/DiscoverMore";
 import DividerWithArrows from "@/components/DividerWithArrows";
+import DualityScienceReligion from "@/components/DualityScienceReligion";
 import Header from "@/components/Header";
 
 const Home = () => {
   return (
-    <div className="min-h-screen bg-defaultBackground">
+    <div className="min-h-screen bg-defaultBackground flex flex-col">
       <Header />
       <header className="relative bg-gray-200 h-[500px]">
         <div
@@ -20,7 +21,7 @@ const Home = () => {
           </div>
         </div>
       </header>
-      <main className="container mx-auto px-4 pt-16 flex md:flex-row flex-col">
+      <main className="container mx-auto px-4 py-16 flex md:flex-row flex-col">
         <div className="flex flex-col items-center">
           <h2 className="text-2xl font-bold mb-4 text-title">Holistic Education</h2>
           <p className="text-text mb-4 font-medium text-justify">
@@ -36,6 +37,7 @@ const Home = () => {
         </div>
       </main>
       <DiscoverMore/>
+      <DualityScienceReligion/>
     </div>
   );
 };

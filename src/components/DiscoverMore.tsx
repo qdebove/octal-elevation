@@ -1,35 +1,52 @@
 import { ICONS_WITH_TEXT } from "@/constants/text.constants";
-import React, { useState } from "react";
+import React, { useMemo, useState } from "react";
+import { FaMusic, FaWaveSquare } from "react-icons/fa";
+import { GiGrowth, GiInfinity } from "react-icons/gi";
 
 const DiscoverMore: React.FC = () => {
-  const icons = ICONS_WITH_TEXT;
+  const icons = useMemo(() => ICONS_WITH_TEXT, []);
   const [activeText, setActiveText] = useState<string>(icons[0].text);
+  const [activeIndex, setActiveIndex] = useState<number>(0);
 
-  const handleMouseEnter = (text: string) => {
+  const handleMouseEnter = (text: string, index: number) => {
     setActiveText(text);
+    setActiveIndex(index);
   };
 
-  const handleClick = (text: string) => {
+  const handleClick = (text: string, index: number) => {
     setActiveText(text);
+    setActiveIndex(index);
   };
+
+  const iconComponents = [
+    <GiInfinity size={24} />,
+    <FaMusic size={24} />,
+    <GiGrowth size={24} />,
+    <FaWaveSquare size={24} />
+  ];
 
   return (
-   <section className="container mx-auto px-4 pt-16 text-center">
-      <h2 className="text-4xl font-extrabold mb-8 text-title">Discover More</h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+   <section className="w-full bg-secondBackground">
+    <div className="container mx-auto px-4 p-16">
+      <h2 className="text-4xl font-extrabold mb-8 text-title text-center">Discover More</h2>
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {icons.map((icon, index) => (
           <h3
             key={index}
-            className="hover:shadow-xl cursor-pointer transition-shadow text-xl font-bold mb-4 text-title flex flex-col items-center justify-center"
-            onMouseEnter={() => handleMouseEnter(icon.text)}
-            onClick={() => handleClick(icon.text)}>
+            className={`p-4 hover:shadow-lg cursor-pointer transition-shadow text-xl font-bold mb-4 text-subTitle flex flex-col items-center justify-center ${
+              activeIndex === index ? "text-selected bg-[#ebf0ec] rounded-md" : ""
+            }`}
+            onMouseEnter={() => handleMouseEnter(icon.text, index)}
+            onClick={() => handleClick(icon.text, index)}>
+              {iconComponents[index]}
               {icon.title}
           </h3>
         ))}
       </div>
-      <div className="mt-8 p-8 bg-white rounded-lg shadow-md">
-        <p className="text-gray-700">{activeText}</p>
+      <div className="mt-8">
+        <p className="text-gray-700 text-justify p-4">{activeText}</p>
       </div>
+    </div>
    </section>
   );
 }

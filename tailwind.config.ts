@@ -13,10 +13,15 @@ const config: Config = {
       },
       colors: {
         defaultBackground: "#fffbf3",
+        secondBackground: "#fff3da",
+        button: "#5b6b4d",
+        buttonHover: "#49563e"
       },
       textColor: {
         title: "#5c655a",
-        text: "#928f85"
+        subTitle: "#a08d77",
+        text: "#75736b",
+        background: "#fffbf3"
       },
     },
   },
