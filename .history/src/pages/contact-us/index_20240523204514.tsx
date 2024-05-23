@@ -1,0 +1,93 @@
+import React from "react";
+
+const Contact: React.FC = () => {
+  return (
+    <div className="min-h-screen bg-defaultBackground">
+      <main className="container mx-auto px-4 py-16">
+        <h1 className="text-4xl font-bold mb-8 text-title text-center"">
+          Contact Us
+        </h1>
+
+        <div className="flex flex-col md:flex-row justify-between items-center mb-16">
+          <div className="w-full md:w-1/2 md:mb-0 md:pr-8">
+            <h2 className="text-2xl font-bold mb-4">
+              Any Questions ? Fell free to ask !
+            </h2>
+            <form className="bg-white p-8 rounded-lg shadow-md">
+              <div className="mb-4">
+                <label
+                  htmlFor="name"
+                  className="block text-text font-bold mb-2"
+                >
+                  Name
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  className="w-full px-3 py-2 border rounded-lg shadow-sm focus:outline-none focus:border-default"
+                  required
+                />
+              </div>
+              <div className="mb-4">
+                <label
+                  htmlFor="email"
+                  className="block text-text font-bold mb-2"
+                >
+                  Email
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  className="w-full px-3 py-2 border rounded-lg shadow-sm focus:outline-none focus:border-default"
+                  required
+                />
+              </div>
+              <div className="mb-4">
+                <label
+                  htmlFor="subject"
+                  className="block text-text font-bold mb-2"
+                >
+                  Subject
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  className="w-full px-3 py-2 border rounded-lg shadow-sm focus:outline-none focus:border-default"
+                  required
+                />
+              </div>
+              <div className="mb-4">
+                <label
+                  htmlFor="message"
+                  className="block text-text font-bold mb-2"
+                >
+                  Message
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows={5}
+                  className="w-full px-3 py-2 border rounded-lg shadow-sm focus:outline-none focus:border-default"
+                  required
+                ></textarea>
+              </div>
+              <div className="text-center">
+                <button
+                  type="submit"
+                  className="bg-button text-white px-4 py-2 rounded hover:bg-buttonHover"
+                >
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+  );
+};
+
+export default Contact;

@@ -27,6 +27,9 @@ const config: Config = {
         background: "#fffbf3",
         secondBackground: "#fff3da",
       },
+      borderColor: {
+        default: "#5b6b4d",
+      },
     },
   },
   plugins: [],
