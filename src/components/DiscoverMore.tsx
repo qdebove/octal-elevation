@@ -1,11 +1,10 @@
 import { ICONS_WITH_TEXT } from "@/constants/text.constants";
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { FaMusic, FaWaveSquare } from "react-icons/fa";
 import { GiGrowth, GiInfinity } from "react-icons/gi";
 
 const DiscoverMore: React.FC = () => {
-  const icons = useMemo(() => ICONS_WITH_TEXT, []);
-  const [activeText, setActiveText] = useState<string>(icons[0].text);
+  const [activeText, setActiveText] = useState<string>(ICONS_WITH_TEXT[0].text);
   const [activeIndex, setActiveIndex] = useState<number>(0);
 
   const handleMouseEnter = (text: string, index: number) => {
@@ -32,12 +31,12 @@ const DiscoverMore: React.FC = () => {
           Discover More
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {icons.map((icon, index) => (
+          {ICONS_WITH_TEXT.map((icon, index) => (
             <h3
               key={index}
-              className={`p-4 hover:shadow-lg cursor-pointer transition-shadow text-xl font-bold mb-4 flex flex-col items-center justify-center ${
+              className={`p-4 hover:shadow-xl transition-shadow text-xl font-bold mb-4 flex flex-col items-center justify-center ${
                 activeIndex === index
-                  ? "text-title bg-selected rounded-md"
+                  ? "text-secondBackground bg-subTitle rounded-md"
                   : "text-subTitle"
               }`}
               onMouseEnter={() => handleMouseEnter(icon.text, index)}
@@ -49,7 +48,7 @@ const DiscoverMore: React.FC = () => {
           ))}
         </div>
         <div className="mt-8">
-          <p className="text-gray-700 text-justify p-4">{activeText}</p>
+          <p className="text-gray-700 text-center p-4">{activeText}</p>
         </div>
       </div>
     </section>

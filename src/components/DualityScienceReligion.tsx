@@ -17,7 +17,7 @@ const DualityScienceReligion: React.FC = () => {
           />
         </div>
         <div className="w-full md:w-1/2 md:pl-8 flex flex-col">
-          <p className="text-text mb-4">
+          <p className="text-text mb-4 text-justify">
             Science reveals the intricacies of the universe through empirical
             evidence and rigorous experimentation. It uncovers the laws of
             nature, the structure of matter, and the complexities of life. From
@@ -26,7 +26,7 @@ const DualityScienceReligion: React.FC = () => {
           </p>
           <Link
             href="/science"
-            className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center"
+            className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center md:self-start"
           >
             More Information
           </Link>
@@ -35,7 +35,7 @@ const DualityScienceReligion: React.FC = () => {
 
       <div className="flex flex-col justify-end md:flex-row items-center">
         <div className="w-full md:w-1/2 md:pr-8 order-last md:order-first flex flex-col">
-          <p className="text-text mb-4">
+          <p className="text-text mb-4 text-justify">
             Religion offers profound insights into the spiritual and moral
             dimensions of human existence. It provides a framework for
             understanding the purpose of life, the nature of the divine, and the
@@ -45,7 +45,7 @@ const DualityScienceReligion: React.FC = () => {
           </p>
           <Link
             href="/religion"
-            className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center"
+            className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center md:self-end"
           >
             More Information
           </Link>

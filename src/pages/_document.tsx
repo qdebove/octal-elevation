@@ -9,7 +9,7 @@ export default function Document() {
           rel="stylesheet"
         />
       </Head>
-      <body className="font-cormorant">
+      <body className="font-cormorant min-h-screen bg-defaultBackground">
         <Main />
         <NextScript />
       </body>

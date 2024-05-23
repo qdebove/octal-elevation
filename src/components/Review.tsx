@@ -87,7 +87,7 @@ const Review: React.FC = () => {
                     </h3>
                   </div>
                 </div>
-                <p className="text-text">{review.review}</p>
+                <p className="text-text text-justify">{review.review}</p>
               </div>
             </div>
           ))}
@@ -95,6 +95,6 @@ const Review: React.FC = () => {
       </div>
     </section>
   );
-};
+}
 
 export default Review;
