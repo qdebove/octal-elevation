@@ -19,6 +19,8 @@ const config: Config = {
         footer: "#5b6b4d",
         selected: "#bdc8b3",
         subTitle: "#a08d77",
+        success: "#68a357",
+        error: "#d9534f",
       },
       textColor: {
         title: "#5c655a",
@@ -26,9 +28,13 @@ const config: Config = {
         text: "#75736b",
         background: "#fffbf3",
         secondBackground: "#fff3da",
+        success: "#68a357",
+        error: "#d9534f",
       },
       borderColor: {
         default: "#5b6b4d",
+        success: "#68a357",
+        error: "#d9534f",
       },
     },
   },
