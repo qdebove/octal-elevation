@@ -1,19 +1,17 @@
-import React from 'react';
-import Footer from './Footer';
+import React from "react";
+import Footer from "./Footer";
 import Header from "./Header";
 
 interface LayoutProps {
   children: React.ReactNode;
 }
 
-const GlobalLayout: React.FC<LayoutProps> = ({ children }) => {
+export default function GlobalLayout({ children }: LayoutProps) {
   return (
     <>
-      <Header/>
+      <Header />
       {children}
-      <Footer/>
+      <Footer />
     </>
   );
-};
-
-export default GlobalLayout;
+}

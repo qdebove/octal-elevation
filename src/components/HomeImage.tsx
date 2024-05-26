@@ -1,6 +1,9 @@
+import { useTranslations } from "next-intl";
 import React from "react";
 
 const HomeImage: React.FC = () => {
+  const t = useTranslations("HOME_IMAGE");
+
   return (
     <header className="relative  h-[500px]">
       <div
@@ -9,10 +12,8 @@ const HomeImage: React.FC = () => {
       ></div>
       <div className="relative container mx-auto px-4 py-16 flex justify-center items-center">
         <div className="text-center text-title">
-          <div className="text-5xl font-bold mb-4">Octal Elevation</div>
-          <p className="text-xl font-bold mb-8">
-            Your path to holistic health and spiritual growth
-          </p>
+          <div className="text-5xl font-bold mb-4">{t("TITLE")}</div>
+          <p className="text-xl font-bold mb-8">{t("DESCRIPTION")}</p>
         </div>
       </div>
     </header>

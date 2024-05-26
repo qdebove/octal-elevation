@@ -1,9 +1,11 @@
 import { ICONS_WITH_TEXT } from "@/constants/text.constants";
+import { useTranslations } from "next-intl";
 import React, { useState } from "react";
 import { FaMusic, FaWaveSquare } from "react-icons/fa";
 import { GiGrowth, GiInfinity } from "react-icons/gi";
 
 const DiscoverMore: React.FC = () => {
+  const t = useTranslations("DISCOVER_MORE");
   const [activeText, setActiveText] = useState<string>(ICONS_WITH_TEXT[0].text);
   const [activeIndex, setActiveIndex] = useState<number>(0);
 
@@ -28,7 +30,7 @@ const DiscoverMore: React.FC = () => {
     <section className="w-full bg-secondBackground">
       <div className="container mx-auto px-4 p-16">
         <h2 className="text-4xl font-extrabold mb-8 text-title text-center">
-          Discover More
+          {t("TITLE")}
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {ICONS_WITH_TEXT.map((icon, index) => (
@@ -43,12 +45,12 @@ const DiscoverMore: React.FC = () => {
               onClick={() => handleClick(icon.text, index)}
             >
               {iconComponents[index]}
-              {icon.title}
+              {t(icon.title)}
             </h3>
           ))}
         </div>
         <div className="mt-8">
-          <p className="text-gray-700 text-center p-4">{activeText}</p>
+          <p className="text-gray-700 text-center p-4">{t(activeText)}</p>
         </div>
       </div>
     </section>

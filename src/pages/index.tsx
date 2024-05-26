@@ -14,6 +14,14 @@ const Home = () => {
       <Review />
     </div>
   );
-}
+};
 
 export default Home;
+
+export async function getStaticProps(context: { locale: string }) {
+  return {
+    props: {
+      messages: (await import(`../../messages/${context.locale}.json`)).default,
+    },
+  };
+}
