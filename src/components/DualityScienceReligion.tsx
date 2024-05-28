@@ -47,6 +47,26 @@ const DualityScienceReligion: React.FC = () => {
           />
         </div>
       </div>
+
+      <div className="flex flex-col justify-start md:flex-row items-center mt-16">
+        <div className="w-1/3 md:max-w-48 mb-4 md:mb-0">
+          <img
+            src="/images/home-medicine.png"
+            alt="Duality"
+            className="rounded-lg shadow-md"
+          />
+        </div>
+        <div className="w-full md:w-1/2 md:pl-8 flex flex-col">
+          <p className="text-text mb-4 text-justify">{t("MEDICINE_PSYCHOLOGY_TEXT")}</p>
+          <Link
+            href="/med-and-psy"
+            className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center md:self-start"
+          >
+            {t("MORE_INFO")}
+          </Link>
+        </div>
+      </div>
+
     </section>
   );
 };

@@ -16,6 +16,7 @@
     "TITLE": "Dualité Science - Religion",
     "SCIENCE_TEXT": "La science révèle les complexités de l'univers grâce à des preuves empiriques et à une expérimentation rigoureuse. Elle dévoile les lois de la nature, la structure de la matière et les complexités de la vie. Du niveau atomique aux phénomènes cosmiques, la science fournit une compréhension systématique du monde physique.",
     "RELIGION_TEXT": "La religion offre des perspectives profondes sur les dimensions spirituelles et morales de l'existence humaine. Elle fournit un cadre pour comprendre le but de la vie, la nature du divin et le chemin vers l'accomplissement spirituel. À travers les textes sacrés, les rituels et les enseignements, la religion enrichit notre compréhension du monde métaphysique.",
+    "MEDICINE_PSYCHOLOGY_TEXT": "La médecine explore le potentiel de la fréquence de 8Hz pour améliorer la régénération cellulaire et promouvoir la guérison. Les applications thérapeutiques de cette fréquence vont de la réduction du stress à l'amélioration des fonctions cognitives, soutenant ainsi la santé et le bien-être général. La psychologie se penche sur l'impact de la fréquence de 8Hz sur l'esprit humain. De l'induction d'états méditatifs et de l'équilibre émotionnel aux 8 circuits de conscience de Timothy Leary, cette fréquence offre des perspectives profondes sur le développement cognitif et émotionnel.",
     "MORE_INFO": "Plus d'Informations"
   },
 
@@ -75,5 +76,24 @@
   "8HZBE_DESC": "Les techniques d'entraînement des ondes cérébrales, telles que les battements binauraux, utilisent des fréquences de 8Hz pour synchroniser les ondes cérébrales. Cela peut aider à induire un état méditatif, à réduire le stress et à améliorer la clarté mentale. La fréquence de 8Hz est particulièrement efficace pour améliorer la relaxation et la concentration mentale.",
 
   "8HZEB_TITLE": "8Hz et Équilibre Émotionnel",
-  "8HZEB_DESC": "L'exposition à des fréquences de 8Hz a été liée à une amélioration de l'équilibre émotionnel et à une réduction du stress. Cette fréquence peut aider à réguler l'humeur, à réduire l'anxiété et à promouvoir un sentiment de bien-être. Elle est souvent utilisée dans des contextes thérapeutiques pour soutenir la santé émotionnelle."
+  "8HZEB_DESC": "L'exposition à des fréquences de 8Hz a été liée à une amélioration de l'équilibre émotionnel et à une réduction du stress. Cette fréquence peut aider à réguler l'humeur, à réduire l'anxiété et à promouvoir un sentiment de bien-être. Elle est souvent utilisée dans des contextes thérapeutiques pour soutenir la santé émotionnelle.",
+
+  "CONTACT_US": {
+    "TITLE": "Contactez-Nous",
+    "SUBTITLE": "Pour toute demande de renseignements, collaboration ou pour plus d'informations sur Octal Elevation, veuillez remplir le formulaire ci-dessous. Nous avons hâte de vous lire !",
+    "NAME": "Nom",
+    "EMAIL": "Email",
+    "SUBJECT": "Sujet",
+    "MESSAGE": "Message",
+    "SUBMIT": "Envoyer le Message",
+    "SUCCESS_MESSAGE": "Merci pour votre message ! Nous vous contacterons bientôt.",
+
+    "ERRORS": {
+      "NAME_REQUIRED": "Veuillez entrer votre nom.",
+      "EMAIL_REQUIRED": "Veuillez entrer votre adresse email.",
+      "EMAIL_INVALID": "Veuillez entrer une adresse email valide.",
+      "SUBJECT_REQUIRED": "Veuillez entrer un sujet.",
+      "MESSAGE_REQUIRED": "Veuillez entrer un message."
+    }
+  }
 }

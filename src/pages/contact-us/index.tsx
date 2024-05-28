@@ -1,6 +1,9 @@
+import { useTranslations } from "next-intl";
 import React, { useState } from "react";
 
 const Contact: React.FC = () => {
+  const t = useTranslations("CONTACT_US");
+
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -38,25 +41,25 @@ const Contact: React.FC = () => {
 
     if (!formData.name) {
       valid = false;
-      errors.name = "Name is required.";
+      errors.name = "ERRORS.NAME_REQUIRED";
     }
 
     if (!formData.email) {
       valid = false;
-      errors.email = "Email is required.";
+      errors.email = "ERRORS.EMAIL_REQUIRED";
     } else if (!/\S+@\S+\.\S+/.test(formData.email)) {
       valid = false;
-      errors.email = "Email address is invalid.";
+      errors.email = "ERRORS.EMAIL_INVALID";
     }
 
     if (!formData.subject) {
       valid = false;
-      errors.subject = "Subject is required.";
+      errors.subject = "ERRORS.SUBJECT_REQUIRED";
     }
 
     if (!formData.message) {
       valid = false;
-      errors.message = "Message is required.";
+      errors.message = "ERRORS.MESSAGE_REQUIRED";
     }
 
     setErrors(errors);
@@ -69,7 +72,7 @@ const Contact: React.FC = () => {
       // Perform form submission logic here
       console.log("Form submitted", formData);
       setSuccessMessage(
-        "Thank you for your message. We will get back to you shortly."
+        "SUCCESS_MESSAGE"
       );
       // Reset form
       setFormData({
@@ -91,12 +94,12 @@ const Contact: React.FC = () => {
     <div className="min-h-screen bg-defaultBackground">
       <main className="container mx-auto px-4 py-16">
         <h1 className="text-4xl font-bold mb-8 text-title text-center">
-          Contact Us
+          { t("TITLE") }
         </h1>
         <div className="flex flex-col justify-between items-center mb-16">
           <div className="w-full md:w-1/2 md:mb-0 md:pr-8">
-            <h2 className="text-2xl font-bold mb-4 text-subTitle">
-              Any Questions? Feel free to ask!
+            <h2 className="text-2xl font-bold mb-4 text-subTitle text-justify">
+              { t("SUBTITLE") }*
             </h2>
             <form
               className="bg-white p-8 rounded-lg shadow-md"
@@ -107,7 +110,7 @@ const Contact: React.FC = () => {
                   htmlFor="name"
                   className="block text-text font-bold mb-2"
                 >
-                  Name
+                  { t("NAME")}*
                 </label>
                 <input
                   type="text"
@@ -119,7 +122,7 @@ const Contact: React.FC = () => {
                   required
                 />
                 {errors.name && (
-                  <p className="text-error text-xs mt-1">{errors.name}</p>
+                  <p className="text-error text-xs mt-1">{t(errors.name)}</p>
                 )}
               </div>
               <div className="mb-4">
@@ -127,7 +130,7 @@ const Contact: React.FC = () => {
                   htmlFor="email"
                   className="block text-text font-bold mb-2"
                 >
-                  Email
+                  { t("EMAIL")}*
                 </label>
                 <input
                   type="email"
@@ -139,7 +142,7 @@ const Contact: React.FC = () => {
                   required
                 />
                 {errors.email && (
-                  <p className="text-error text-xs mt-1">{errors.email}</p>
+                  <p className="text-error text-xs mt-1">{t(errors.email)}</p>
                 )}
               </div>
               <div className="mb-4">
@@ -147,7 +150,7 @@ const Contact: React.FC = () => {
                   htmlFor="subject"
                   className="block text-text font-bold mb-2"
                 >
-                  Subject
+                  { t("SUBJECT") }*
                 </label>
                 <input
                   type="text"
@@ -159,7 +162,7 @@ const Contact: React.FC = () => {
                   required
                 />
                 {errors.subject && (
-                  <p className="text-error text-xs mt-1">{errors.subject}</p>
+                  <p className="text-error text-xs mt-1">{t(errors.subject)}</p>
                 )}
               </div>
               <div className="mb-4">
@@ -167,7 +170,7 @@ const Contact: React.FC = () => {
                   htmlFor="message"
                   className="block text-text font-bold mb-2"
                 >
-                  Message
+                  { t("MESSAGE") }*
                 </label>
                 <textarea
                   id="message"
@@ -179,7 +182,7 @@ const Contact: React.FC = () => {
                   required
                 ></textarea>
                 {errors.message && (
-                  <p className="text-error text-xs mt-1">{errors.message}</p>
+                  <p className="text-error text-xs mt-1">{t(errors.message)}</p>
                 )}
               </div>
               <div className="text-center">
@@ -187,11 +190,11 @@ const Contact: React.FC = () => {
                   type="submit"
                   className="bg-button text-white px-4 py-2 rounded hover:bg-buttonHover"
                 >
-                  Send Message
+                  { t("SUBMIT") }
                 </button>
               </div>
               {successMessage && (
-                <p className="text-success text-xs mt-4">{successMessage}</p>
+                <p className="text-success text-xs mt-4">{t(successMessage)}</p>
               )}
             </form>
           </div>

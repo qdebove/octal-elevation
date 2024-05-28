@@ -16,6 +16,7 @@
     "TITLE": "Duality Science - Religion",
     "SCIENCE_TEXT": "Science reveals the intricacies of the universe through empirical evidence and rigorous experimentation. It uncovers the laws of nature, the structure of matter, and the complexities of life. From the atomic level to cosmic phenomena, science provides a systematic understanding of the physical world.",
     "RELIGION_TEXT": "Religion offers profound insights into the spiritual and moral dimensions of human existence. It provides a framework for understanding the purpose of life, the nature of the divine, and the path to spiritual fulfillment. Through sacred texts, rituals, and teachings, religion enriches our understanding of the metaphysical world.",
+    "MEDICINE_PSYCHOLOGY_TEXT": "Medicine explores the 8Hz frequency's potential to enhance cellular regeneration and promote healing. This frequency's therapeutic applications range from stress reduction to improved cognitive function, supporting overall health and well-being. Psychology delves into the impact of the 8Hz frequency on the human mind. From inducing meditative states and emotional balance to Timothy Leary's 8 circuits of consciousness, this frequency offers profound insights into cognitive and emotional development.",
     "MORE_INFO": "More Information"
   },
 
@@ -75,5 +76,24 @@
   "8HZBE_DESC": "Brainwave entrainment techniques, such as binaural beats, use 8Hz frequencies to synchronize brainwaves. This can help induce a meditative state, reduce stress, and improve mental clarity. The 8Hz frequency is particularly effective for enhancing relaxation and mental focus.",
 
   "8HZEB_TITLE": "8Hz and Emotional Balance",
-  "8HZEB_DESC": "Exposure to 8Hz frequencies has been linked to improved emotional balance and stress reduction. This frequency can help regulate mood, reduce anxiety, and promote a sense of well-being. It is often used in therapeutic settings to support emotional health."
+  "8HZEB_DESC": "Exposure to 8Hz frequencies has been linked to improved emotional balance and stress reduction. This frequency can help regulate mood, reduce anxiety, and promote a sense of well-being. It is often used in therapeutic settings to support emotional health.",
+
+  "CONTACT_US": {
+    "TITLE": "Contact Us",
+    "SUBTITLE": "For inquiries, collaborations, or more information about Octal Elevation, please fill out the form below. We look forward to hearing from you!",
+    "NAME": "Name",
+    "EMAIL": "Email",
+    "SUBJECT": "Subject",
+    "MESSAGE": "Message",
+    "SUBMIT": "Send Message",
+    "SUCCESS_MESSAGE": "Your message has been sent successfully. We will get back to you shortly. Thank you!",
+
+    "ERRORS": {
+      "NAME_REQUIRED": "Name is required",
+      "EMAIL_REQUIRED": "Email is required",
+      "EMAIL_INVALID": "Invalid email address",
+      "SUBJECT_REQUIRED": "Subject is required",
+      "MESSAGE_REQUIRED": "Message is required"
+    }
+  }
 }

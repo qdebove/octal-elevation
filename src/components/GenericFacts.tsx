@@ -15,7 +15,7 @@ const GenericFacts: React.FC<GenericFactsProps> = ({
 
   return (
     <div className="min-h-screen">
-      <h1 className="text-4xl font-bold mb-8 text-title text-center">
+      <h1 className="text-4xl font-bold mb-8 text-title text-center pt-16">
           {t(title)}
         </h1>
         {facts.map((fact, index) => (
@@ -26,7 +26,7 @@ const GenericFacts: React.FC<GenericFactsProps> = ({
             } ${index === 0 && 'pt-16'} ${index === facts.length - 1 && 'pb-16'} ${index % 2 !== 0 && 'bg-secondBackground'}`}
           >
             <div className="container mx-auto flex flex-col md:flex-row items-center">
-              <div className="w-full md:w-1/2 mb-4 md:mb-0">
+              <div className="w-full md:w-1/2 mb-4 md:mb-0 flex justify-center">
                 <img
                   src={fact.img}
                   alt={t(fact.title)}
