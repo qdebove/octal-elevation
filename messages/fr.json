@@ -93,7 +93,8 @@
       "EMAIL_REQUIRED": "Veuillez entrer votre adresse email.",
       "EMAIL_INVALID": "Veuillez entrer une adresse email valide.",
       "SUBJECT_REQUIRED": "Veuillez entrer un sujet.",
-      "MESSAGE_REQUIRED": "Veuillez entrer un message."
+      "MESSAGE_REQUIRED": "Veuillez entrer un message.",
+      "SERVER_ERROR": "Une erreur s'est produite lors de l'envoi du message. Veuillez réessayer plus tard."
     }
   }
 }

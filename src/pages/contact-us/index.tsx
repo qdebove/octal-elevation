@@ -1,8 +1,10 @@
 import { useTranslations } from "next-intl";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 
 const Contact: React.FC = () => {
   const t = useTranslations("CONTACT_US");
+
+  const [isLoading, setIsLoading] = useState(true);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -19,6 +21,23 @@ const Contact: React.FC = () => {
   });
 
   const [successMessage, setSuccessMessage] = useState("");
+  const [serverErrorMessage, setServerErrorMessage] = useState("");
+
+  useEffect(() => {
+    fetch("/api/csrfToken")
+      .then((res) => {
+        if (!res.ok) {
+          setServerErrorMessage("ERRORS.SERVER_ERROR");
+        }
+      })
+      .catch((error) => {
+        console.error("CSRF token fetch error", error);
+        setServerErrorMessage("ERRORS.SERVER_ERROR");
+      })
+      .finally(() => {
+        setIsLoading(false);
+      });
+  }, []);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
@@ -69,24 +88,30 @@ const Contact: React.FC = () => {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (validateForm()) {
-      // Perform form submission logic here
-      console.log("Form submitted", formData);
-      setSuccessMessage(
-        "SUCCESS_MESSAGE"
-      );
-      // Reset form
-      setFormData({
-        name: "",
-        email: "",
-        subject: "",
-        message: "",
-      });
-      setErrors({
-        name: "",
-        email: "",
-        subject: "",
-        message: "",
-      });
+      setIsLoading(true);
+      try {
+        // Perform form submission logic here
+        console.log("Form submitted", formData);
+        setSuccessMessage("SUCCESS_MESSAGE");
+        // Reset form
+        setFormData({
+          name: "",
+          email: "",
+          subject: "",
+          message: "",
+        });
+        setErrors({
+          name: "",
+          email: "",
+          subject: "",
+          message: "",
+        });
+      } catch (error) {
+        // Handle error
+        console.error("Form submission error", error);
+      } finally {
+        setIsLoading(false);
+      }
     }
   };
 
@@ -94,23 +119,28 @@ const Contact: React.FC = () => {
     <div className="min-h-screen bg-defaultBackground">
       <main className="container mx-auto px-4 py-16">
         <h1 className="text-4xl font-bold mb-8 text-title text-center">
-          { t("TITLE") }
+          {t("TITLE")}
         </h1>
         <div className="flex flex-col justify-between items-center mb-16">
           <div className="w-full md:w-1/2 md:mb-0 md:pr-8">
             <h2 className="text-2xl font-bold mb-4 text-subTitle text-justify">
-              { t("SUBTITLE") }*
+              {t("SUBTITLE")}*
             </h2>
             <form
-              className="bg-white p-8 rounded-lg shadow-md"
+              className="bg-white p-8 rounded-lg shadow-md relative"
               onSubmit={handleSubmit}
             >
+              {isLoading && (
+                <div className="absolute inset-0 bg-selected bg-opacity-50 flex items-center justify-center z-10">
+                  <div className="loader ease-linear rounded-full border-8 border-t-8 border-selected h-16 w-16"></div>
+                </div>
+              )}
               <div className="mb-4">
                 <label
                   htmlFor="name"
                   className="block text-text font-bold mb-2"
                 >
-                  { t("NAME")}*
+                  {t("NAME")}*
                 </label>
                 <input
                   type="text"
@@ -120,6 +150,7 @@ const Contact: React.FC = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
+                  disabled={isLoading}
                 />
                 {errors.name && (
                   <p className="text-error text-xs mt-1">{t(errors.name)}</p>
@@ -130,7 +161,7 @@ const Contact: React.FC = () => {
                   htmlFor="email"
                   className="block text-text font-bold mb-2"
                 >
-                  { t("EMAIL")}*
+                  {t("EMAIL")}*
                 </label>
                 <input
                   type="email"
@@ -140,6 +171,7 @@ const Contact: React.FC = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
+                  disabled={isLoading}
                 />
                 {errors.email && (
                   <p className="text-error text-xs mt-1">{t(errors.email)}</p>
@@ -150,7 +182,7 @@ const Contact: React.FC = () => {
                   htmlFor="subject"
                   className="block text-text font-bold mb-2"
                 >
-                  { t("SUBJECT") }*
+                  {t("SUBJECT")}*
                 </label>
                 <input
                   type="text"
@@ -160,6 +192,7 @@ const Contact: React.FC = () => {
                   value={formData.subject}
                   onChange={handleChange}
                   required
+                  disabled={isLoading}
                 />
                 {errors.subject && (
                   <p className="text-error text-xs mt-1">{t(errors.subject)}</p>
@@ -170,7 +203,7 @@ const Contact: React.FC = () => {
                   htmlFor="message"
                   className="block text-text font-bold mb-2"
                 >
-                  { t("MESSAGE") }*
+                  {t("MESSAGE")}*
                 </label>
                 <textarea
                   id="message"
@@ -180,6 +213,7 @@ const Contact: React.FC = () => {
                   value={formData.message}
                   onChange={handleChange}
                   required
+                  disabled={isLoading}
                 ></textarea>
                 {errors.message && (
                   <p className="text-error text-xs mt-1">{t(errors.message)}</p>
@@ -189,13 +223,19 @@ const Contact: React.FC = () => {
                 <button
                   type="submit"
                   className="bg-button text-white px-4 py-2 rounded hover:bg-buttonHover"
+                  disabled={isLoading}
                 >
-                  { t("SUBMIT") }
+                  {t("SUBMIT")}
                 </button>
               </div>
-              {successMessage && (
-                <p className="text-success text-xs mt-4">{t(successMessage)}</p>
-              )}
+              {(successMessage && (
+                <p className="text-success text-xl mt-8">{t(successMessage)}</p>
+              )) ||
+                (serverErrorMessage && (
+                  <p className="text-error text-xl mt-8">
+                    {t(serverErrorMessage)}
+                  </p>
+                ))}
             </form>
           </div>
         </div>

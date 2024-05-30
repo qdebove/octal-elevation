@@ -93,7 +93,8 @@
       "EMAIL_REQUIRED": "Email is required",
       "EMAIL_INVALID": "Invalid email address",
       "SUBJECT_REQUIRED": "Subject is required",
-      "MESSAGE_REQUIRED": "Message is required"
+      "MESSAGE_REQUIRED": "Message is required",
+      "SERVER_ERROR": "An error occurred while sending your message. Please try again later."
     }
   }
 }
