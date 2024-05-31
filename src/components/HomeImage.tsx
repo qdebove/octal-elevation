@@ -11,9 +11,11 @@ const HomeImage: React.FC = () => {
         style={{ backgroundImage: "url(/images/home_background.png" }}
       ></div>
       <div className="relative container mx-auto px-4 py-16 flex justify-center items-center">
-        <div className="text-center text-title">
-          <div className="text-5xl font-bold mb-4">{t("TITLE")}</div>
-          <p className="text-xl font-bold mb-8">{t("DESCRIPTION")}</p>
+        <div className="text-center">
+          <div className="text-title text-5xl font-bold mb-4">{t("TITLE")}</div>
+          <p className="text-black text-xl font-bold mb-8">
+            {t("DESCRIPTION")}
+          </p>
         </div>
       </div>
     </header>

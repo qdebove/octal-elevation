@@ -1,22 +1,24 @@
+import { useTranslations } from "next-intl";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 
 const menuItems = [
-  { name: "Home", path: "/" },
-  { name: "Science", path: "/science" },
-  { name: "Religion", path: "/religion" },
-  { name: "Medecine and Psychology", path: "/med-and-psy" },
-  { name: "Products", path: "/products" },
-  { name: "Contact-us", path: "/contact-us" },
-  { name: "About", path: "/about" },
+  { name: "HOME", path: "/" },
+  { name: "SCIENCE", path: "/science" },
+  { name: "RELIGION", path: "/religion" },
+  { name: "MEDICINE_AND_PSYCHOLOGY", path: "/med-and-psy" },
+  { name: "PRODUCTS", path: "/products" },
+  { name: "CONTACT_US", path: "/contact-us" },
+  { name: "ABOUT", path: "/about" },
 ];
 
 const Header: React.FC = () => {
+  const t = useTranslations("MENU_ITEMS");
   const router = useRouter();
   const [currentPath, setCurrentPath] = useState<string>(menuItems[0].path);
-  
+
   useEffect(() => {
-    if(router.isReady) {
+    if (router.isReady) {
       setCurrentPath(router.pathname);
     }
   }, [router.pathname, router.isReady]);
@@ -34,7 +36,7 @@ const Header: React.FC = () => {
                   currentPath === item.path ? "underline text-text" : ""
                 }`}
               >
-                {item.name}
+                {t(item.name)}
               </a>
             </li>
           ))}
