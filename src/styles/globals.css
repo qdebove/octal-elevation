@@ -18,3 +18,11 @@
   @apply border-t-default;
   animation: spin 1s infinite linear;
 }
+
+.slick-prev {
+  left: 0;
+}
+
+.slick-next {
+  right: 0;
+}

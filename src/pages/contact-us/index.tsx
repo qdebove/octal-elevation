@@ -85,27 +85,37 @@ const Contact: React.FC = () => {
     return valid;
   };
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (validateForm()) {
       setIsLoading(true);
       try {
-        // Perform form submission logic here
-        console.log("Form submitted", formData);
-        setSuccessMessage("SUCCESS_MESSAGE");
-        // Reset form
-        setFormData({
-          name: "",
-          email: "",
-          subject: "",
-          message: "",
+        const result = await fetch("/api/contact", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
         });
-        setErrors({
-          name: "",
-          email: "",
-          subject: "",
-          message: "",
-        });
+
+        if (result.ok) {
+          setSuccessMessage("SUCCESS_MESSAGE");
+          setFormData({
+            name: "",
+            email: "",
+            subject: "",
+            message: "",
+          });
+          setErrors({
+            name: "",
+            email: "",
+            subject: "",
+            message: "",
+          });
+        } else {
+          setSuccessMessage("");
+          setServerErrorMessage("ERRORS.SERVER_ERROR");
+        }
       } catch (error) {
         // Handle error
         console.error("Form submission error", error);

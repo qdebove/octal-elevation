@@ -12,9 +12,6 @@ const handler = async (req: NextApiRequest, res: NextApiResponse) => {
 
     const transporter = nodemailer.createTransport({
       service: "gmail",
-      host: "smtp.gmail.com",
-      port: 587,
-      secure: false,
       auth: {
         user: process.env.GMAIL_USER,
         pass: process.env.GMAIL_PASS,
@@ -22,8 +19,8 @@ const handler = async (req: NextApiRequest, res: NextApiResponse) => {
     });
 
     const mailOptions = {
-      from: email,
-      to: process.env.GMAIL_USER,
+      from: process.env.GMAIL_EMAIL,
+      to: process.env.GMAIL_EMAIL,
       subject: `Contact form submission from ${name}`,
       text: message,
     };
@@ -32,6 +29,7 @@ const handler = async (req: NextApiRequest, res: NextApiResponse) => {
       await transporter.sendMail(mailOptions);
       res.status(200).json({ success: true });
     } catch (error) {
+      console.error("Error sending email", error);
       res.status(500).json({ success: false, error });
     }
   }

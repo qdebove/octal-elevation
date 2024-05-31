@@ -36,7 +36,7 @@ const DiscoverMore: React.FC = () => {
           {ICONS_WITH_TEXT.map((icon, index) => (
             <h3
               key={index}
-              className={`p-4 hover:shadow-xl transition-shadow text-xl font-bold mb-4 flex flex-col items-center justify-center ${
+              className={`text-center p-4 hover:shadow-xl transition-shadow text-xl font-bold mb-4 flex flex-col items-center justify-center ${
                 activeIndex === index
                   ? "text-secondBackground bg-subTitle rounded-md"
                   : "text-subTitle"
