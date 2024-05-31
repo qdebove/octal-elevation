@@ -106,5 +106,15 @@
       "MESSAGE_REQUIRED": "Veuillez entrer un message.",
       "SERVER_ERROR": "Une erreur s'est produite lors de l'envoi du message. Veuillez réessayer plus tard."
     }
+  },
+
+  "404": {
+    "DESCRIPTION": "Désolé, la page que vous recherchez est introuvable. Veuillez vérifier l'URL ou revenir à la page d'accueil.",
+    "RETURN_HOME": "Retour à la Page d'Accueil"
+  },
+
+  "500": {
+    "DESCRIPTION": "Désolé, une erreur s'est produite sur le serveur. Veuillez réessayer plus tard.",
+    "RETURN_HOME": "Retour à la Page d'Accueil"
   }
 }

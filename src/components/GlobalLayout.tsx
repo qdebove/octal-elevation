@@ -15,3 +15,11 @@ export default function GlobalLayout({ children }: LayoutProps) {
     </>
   );
 }
+
+export async function getStaticProps(context: { locale: string }) {
+  return {
+    props: {
+      messages: (await import(`../../messages/${context.locale}.json`)).default,
+    },
+  };
+}

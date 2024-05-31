@@ -95,6 +95,6 @@ const Review: React.FC = () => {
       </div>
     </section>
   );
-}
+};
 
 export default Review;

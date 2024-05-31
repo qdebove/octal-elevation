@@ -134,7 +134,7 @@ const Contact: React.FC = () => {
         <div className="flex flex-col justify-between items-center mb-16">
           <div className="w-full md:w-1/2 md:mb-0 md:pr-8">
             <h2 className="text-2xl font-bold mb-4 text-subTitle text-justify">
-              {t("SUBTITLE")}*
+              {t("SUBTITLE")}
             </h2>
             <form
               className="bg-white p-8 rounded-lg shadow-md relative"

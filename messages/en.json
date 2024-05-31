@@ -106,5 +106,15 @@
       "MESSAGE_REQUIRED": "Le message est requis",
       "SERVER_ERROR": "Une erreur s'est produite lors de l'envoi de votre message. Veuillez réessayer plus tard."
     }
+  },
+
+  "404": {
+    "DESCRIPTION": "Sorry, the page you are looking for does not exist. Please check the URL or go back to the homepage.",
+    "RETURN_HOME": "Return to Homepage"
+  },
+
+  "500": {
+    "DESCRIPTION": "Sorry, something went wrong on our end. Please try again later.",
+    "RETURN_HOME": "Return to Homepage"
   }
 }

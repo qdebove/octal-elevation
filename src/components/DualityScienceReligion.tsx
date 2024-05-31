@@ -57,7 +57,9 @@ const DualityScienceReligion: React.FC = () => {
           />
         </div>
         <div className="w-full md:w-1/2 md:pl-8 flex flex-col">
-          <p className="text-text mb-4 text-justify">{t("MEDICINE_PSYCHOLOGY_TEXT")}</p>
+          <p className="text-text mb-4 text-justify">
+            {t("MEDICINE_PSYCHOLOGY_TEXT")}
+          </p>
           <Link
             href="/med-and-psy"
             className="bg-button text-background px-4 py-2 rounded hover:bg-buttonHover self-center md:self-start"
@@ -66,7 +68,6 @@ const DualityScienceReligion: React.FC = () => {
           </Link>
         </div>
       </div>
-
     </section>
   );
 };
