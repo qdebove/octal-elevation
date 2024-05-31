@@ -4,7 +4,7 @@ import React from "react";
 
 const Science: React.FC = () => {
   return (
-    <GenericFacts facts={SCIENCE_FACTS} title="Octal Elevation and Science" />
+    <GenericFacts facts={SCIENCE_FACTS} title="OCTAL_ELEVATION_AND_SCIENCE" />
   );
 };
 

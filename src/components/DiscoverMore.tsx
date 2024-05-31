@@ -20,10 +20,10 @@ const DiscoverMore: React.FC = () => {
   };
 
   const iconComponents = [
-    <GiInfinity size={24} />,
-    <FaMusic size={24} />,
-    <GiGrowth size={24} />,
-    <FaWaveSquare size={24} />,
+    <GiInfinity key={0} size={24} />,
+    <FaMusic key={1} size={24} />,
+    <GiGrowth key={2} size={24} />,
+    <FaWaveSquare key={3} size={24} />,
   ];
 
   return (

@@ -1,18 +1,25 @@
 import { useRouter } from "next/router";
+import { useEffect, useState } from "react";
+
+const menuItems = [
+  { name: "Home", path: "/" },
+  { name: "Science", path: "/science" },
+  { name: "Religion", path: "/religion" },
+  { name: "Medecine and Psychology", path: "/med-and-psy" },
+  { name: "Products", path: "/products" },
+  { name: "Contact-us", path: "/contact-us" },
+  { name: "About", path: "/about" },
+];
 
 const Header: React.FC = () => {
   const router = useRouter();
-  const currentPath = router.pathname;
-
-  const menuItems = [
-    { name: "Home", path: "/" },
-    { name: "Science", path: "/science" },
-    { name: "Religion", path: "/religion" },
-    { name: "Medecine and Psychology", path: "/med-and-psy" },
-    { name: "Products", path: "/products" },
-    { name: "Contact-us", path: "/contact-us" },
-    { name: "About", path: "/about" },
-  ];
+  const [currentPath, setCurrentPath] = useState<string>(menuItems[0].path);
+  
+  useEffect(() => {
+    if(router.isReady) {
+      setCurrentPath(router.pathname);
+    }
+  }, [router.pathname, router.isReady]);
 
   return (
     <nav className="bg-defaultBackground shadow-md sticky top-0 z-50">
