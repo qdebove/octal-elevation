@@ -1,4 +1,5 @@
 import GlobalLayout from "@/components/GlobalLayout";
+import { Analytics } from '@vercel/analytics/react';
 import { NextIntlClientProvider } from "next-intl";
 import type { AppProps } from "next/app";
 import { useRouter } from "next/router";
@@ -27,6 +28,7 @@ function MyApp({ Component, pageProps }: AppProps) {
     >
       <GlobalLayout>
         <Component {...pageProps} />
+        <Analytics />
       </GlobalLayout>
     </NextIntlClientProvider>
   );
