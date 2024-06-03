@@ -1,21 +1,22 @@
 import { useTranslations } from "next-intl";
+import Link from "next/link";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 
 const menuItems = [
   { name: "HOME", path: "/" },
-  { name: "SCIENCE", path: "/science" },
-  { name: "RELIGION", path: "/religion" },
-  { name: "MEDICINE_AND_PSYCHOLOGY", path: "/med-and-psy" },
-  { name: "PRODUCTS", path: "/products" },
-  { name: "CONTACT_US", path: "/contact-us" },
   { name: "ABOUT", path: "/about" },
+  { name: "HOW_IT_WORKS", path: "/science" },
+  { name: "BENEFITS", path: "/religion" },
+  { name: "TESTIMONIALS", path: "/med-and-psy" },
+  { name: "GET_STARTED", path: "/products" }
 ];
 
 const Header: React.FC = () => {
-  const t = useTranslations("MENU_ITEMS");
+  const t = useTranslations();
   const router = useRouter();
   const [currentPath, setCurrentPath] = useState<string>(menuItems[0].path);
+  const [isOpen, setIsOpen] = useState<boolean>(false);
 
   useEffect(() => {
     if (router.isReady) {
@@ -23,26 +24,48 @@ const Header: React.FC = () => {
     }
   }, [router.pathname, router.isReady]);
 
+  const toggleMenu = () => {
+    setIsOpen(!isOpen);
+  };
+
   return (
-    <nav className="bg-defaultBackground shadow-md sticky top-0 z-50">
-      <div className="container mx-auto px-4 py-2 flex justify-center items-center">
-        {/* <div className="text-lg font-bold">Logo</div> */}
-        <ul className="flex space-x-4 flex-wrap justify-center font-bold text-base">
+    <header className="bg-secondBackground py-6 shadow-md sticky top-0">
+      <nav className="container mx-auto flex justify-between items-center px-4 md:px-0">
+        <div className="text-2xl font-cormorant text-title">{t('HOME_IMAGE.TITLE')}</div>
+        <ul className="space-x-4 text-subTitle hidden md:flex">
           {menuItems.map((item) => (
             <li key={item.path}>
-              <a
+              <Link 
                 href={item.path}
-                className={`text-text hover:text-gray-700 ${
-                  currentPath === item.path ? "underline text-text" : ""
-                }`}
-              >
-                {t(item.name)}
-              </a>
+                className={`hover:underline ${currentPath === item.path ? "underline" : ""}`}>
+                  {t(`MENU_ITEMS.${item.name}`)}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="md:hidden z-50">
+          <button onClick={toggleMenu} className="text-title focus:outline-none">
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d={isOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16m-7 6h7"}></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div className={`absolute left-0 right-0 md:hidden bg-secondBackground px-4 pt-4 pb-6 transform transition-transform duration-300 ${isOpen ? "translate-y-0" : "-top-10 -translate-y-full"}`}>
+        <ul className="flex flex-col space-y-4 text-subTitle">
+          {menuItems.map((item) => (
+            <li key={item.path}>
+              <Link 
+                href={item.path}
+                className={`block hover:underline ${currentPath === item.path ? "underline" : ""}`}
+                onClick={() => setIsOpen(false)}>
+                {t(`MENU_ITEMS.${item.name}`)}
+              </Link>
             </li>
           ))}
         </ul>
       </div>
-    </nav>
+    </header>
   );
 };
 

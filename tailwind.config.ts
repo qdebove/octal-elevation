@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        cormorant: ['"Cormorant Garamond"', "serif"],
+        cormorant: ["Cormorant Garamond", "serif"],
       },
       colors: {
         defaultBackground: "#fffbf3",

@@ -1,16 +1,15 @@
 {
   "MENU_ITEMS": {
     "HOME": "Accueil",
-    "SCIENCE": "Science",
-    "RELIGION": "Religion",
-    "MEDICINE_AND_PSYCHOLOGY": "Médecine et Psychologie",
-    "PRODUCTS": "Produits",
-    "CONTACT_US": "Contactez-Nous",
-    "ABOUT": "À Propos"
+    "ABOUT": "À Propos",
+    "HOW_IT_WORKS": "Comment Ça Marche",
+    "BENEFITS": "Avantages",
+    "TESTIMONIALS": "Témoignages",
+    "GET_STARTED": "Commencer"
   },
 
   "HOME_IMAGE": {
-    "TITLE": "Élévation Octale",
+    "TITLE": "Elevation Octale",
     "DESCRIPTION": "Votre chemin vers la santé holistique et la croissance spirituelle"
   },
 
