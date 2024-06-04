@@ -1,8 +1,10 @@
 import About from "@/components/About";
+import Benefits from "@/components/Benefits";
 import HomeImage from "@/components/HomeImage";
+import HowItWorks from "@/components/HowItWorks";
 import Head from "next/head";
 
-const Home = () => {
+const Home: React.FC = () => {
   return (
     <div className="bg-defaultBackground text-text">
       <Head>
@@ -13,33 +15,17 @@ const Home = () => {
         <HomeImage />
         <About />
 
-        <section id="how-it-works" className="py-20 bg-secondBackground">
-          <h2 className="text-3xl font-cormorant text-title text-center">
-            How It Works
-          </h2>
+        <HowItWorks />
+        <Benefits />
 
-          <img src="/images/therapeutic_benefits.png" />
-
-          <p className="text-lg text-subTitle mt-4 text-center">
-            Our music leverages the therapeutic benefits of specific sound
-            frequencies and harmonics that align with the natural rhythms of the
-            human body. By tuning into these frequencies, you can enhance your
-            meditation, improve focus, and achieve a deeper state of relaxation.
-          </p>
-          <p className="text-lg text-subTitle mt-4 text-center">
-            Each track is carefully crafted to facilitate a particular aspect of
-            holistic well-being, whether it's stress relief, emotional healing,
-            or spiritual growth.
-          </p>
-        </section>
-
-        <section id="benefits" className="py-20">
+        {/* <section id="benefits" className="py-20">
           <h2 className="text-3xl font-cormorant text-title text-center">
             Benefits
           </h2>
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="p-6 bg-background rounded-lg shadow-lg">
               <h3 className="text-2xl font-cormorant text-title">
+                
                 Enhanced Meditation
               </h3>
               <p className="text-lg text-subTitle mt-2">
@@ -75,7 +61,7 @@ const Home = () => {
               </p>
             </div>
           </div>
-        </section>
+        </section> */}
 
         <section id="testimonials" className="py-20 bg-secondBackground">
           <h2 className="text-3xl font-cormorant text-title text-center">

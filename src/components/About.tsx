@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import DividerWithArrows from "./DividerWithArrows";
 
 const About: React.FC = () => {
@@ -11,7 +12,9 @@ const About: React.FC = () => {
         <p className="text-text mb-4 font-medium text-justify">
           {t("PARAGRAPH_1")}
         </p>
-        <img
+        <Image
+          width={200}
+          height={200}
           src="/images/rose_1_transparent.png"
           alt=""
           className="absolute top-0 bottom-0 opacity-15 w-auto h-full"
@@ -23,7 +26,9 @@ const About: React.FC = () => {
         <p className="text-text mb-4 font-medium text-justify">
           {t("PARAGRAPH_2")}
         </p>
-        <img
+        <Image
+          width={200}
+          height={200}
           src="/images/rose_2_transparent.png"
           alt=""
           className="absolute top-0 bottom-0 opacity-15 w-auto h-full"

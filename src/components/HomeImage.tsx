@@ -8,7 +8,7 @@ const HomeImage: React.FC = () => {
     <header className="relative h-96 sm:h-[500px]">
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url(/images/home_background.png)" }}
+        style={{ backgroundImage: "url(/images/home_background_2.png)" }}
       ></div>
       <div className="relative mx-auto px-4 py-16 flex flex-col justify-between items-center h-full">
         <div className="text-center">
