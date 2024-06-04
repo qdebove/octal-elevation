@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center mb-8">
           <div className="mb-4 md:mb-0">
-            <h3 className="text-2xl font-bold text-center">{t("TITLE")}</h3>
+            <h3 className="text-2xl font-bold text-left">{t("TITLE")}</h3>
             <p>{t("DESCRIPTION")}</p>
           </div>
           <div className="flex space-x-4">

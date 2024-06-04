@@ -32,36 +32,42 @@
 
   "BENEFITS": {
     "TITLE": "Benefits",
-    
+
     "HEADING_1": "Enhanced Meditation",
     "PARAGRAPH_1": "Our music can deepen your meditation practice by promoting relaxation, focus, and mindfulness. The soothing sounds and frequencies help quiet the mind, allowing you to achieve a state of deep inner peace and spiritual connection.",
 
     "HEADING_2": "Stress Relief",
     "PARAGRAPH_2": "Our music can help reduce stress and anxiety by promoting relaxation and calming the mind. The soothing melodies and frequencies create a tranquil environment that encourages emotional balance and mental clarity.",
-    
+
     "HEADING_3": "Emotional Healing",
     "PARAGRAPH_3": "By harmonizing with the body's natural frequencies, our music can support emotional healing and well-being. Whether you're processing grief, overcoming trauma, or seeking inner peace, our tracks can help you navigate your emotional journey.",
 
     "HEADING_4": "Spiritual Growth",
     "PARAGRAPH_4": "Embark on a transformative spiritual journey with our music, which draws inspiration from ancient wisdom and sacred teachings. Whether you're seeking enlightenment, self-discovery, or a deeper connection to the divine, our tracks can guide you on your path to spiritual growth."
-
   },
 
+  "TESTIMONIALS": {
+    "TITLE": "Testimonials",
+    "DESCRIPTION": "Hear what our listeners have to say about their experience with Octal Elevation.",
 
+    "HEADING_1": "Deeply Relaxing",
+    "PARAGRAPH_1": "I've been using Octal Elevation's music for my meditation practice, and it has been a game-changer. The soothing melodies and frequencies help me relax and focus, allowing me to achieve a deeper state of meditation. I highly recommend it to anyone looking to enhance their meditation experience.",
+    "AUTHOR_1": "Sarah K.",
 
+    "HEADING_2": "Stress Relief",
+    "PARAGRAPH_2": "I've been dealing with a lot of stress and anxiety lately, and Octal Elevation's music has been a lifesaver. The calming melodies and frequencies help me unwind and clear my mind, allowing me to find peace and relaxation. I listen to it whenever I need a moment of tranquility.",
+    "AUTHOR_2": "David L.",
 
+    "HEADING_3": "Emotional Healing",
+    "PARAGRAPH_3": "I've been going through a tough time emotionally, and Octal Elevation's music has been a source of comfort and healing. The harmonious sounds and frequencies resonate with me on a deep level, helping me process my emotions and find solace. It's been a powerful tool in my healing journey.",
+    "AUTHOR_3": "Emily S."
+  },
 
-
-
-
-
-
-
-
-
-
-
-
+  "GET_STARTED": {
+    "TITLE": "Get Started",
+    "DESCRIPTION": "Ready to elevate your holistic practices with the power of Octal Elevation? Start your journey today by exploring our curated music collections tailored for meditation, healing, and overall well-being.",
+    "BUTTON": "Start Your Journey"
+  },
 
   "DUALITY_SCIENCE_RELIGION": {
     "TITLE": "Duality Science - Religion",

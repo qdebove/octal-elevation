@@ -6,9 +6,11 @@ const About: React.FC = () => {
   const t = useTranslations("MAIN");
 
   return (
-    <main className="container mx-auto px-4 py-16 flex md:flex-row flex-col">
+    <main className="container mx-auto py-16 flex md:flex-row flex-col px-4">
       <div className="flex flex-col items-center relative">
-        <h2 className="text-2xl font-bold mb-4 text-title">{t("HEADING_1")}</h2>
+        <h2 className="text-3xl font-extrabold mb-8 text-title">
+          {t("HEADING_1")}
+        </h2>
         <p className="text-text mb-4 font-medium text-justify">
           {t("PARAGRAPH_1")}
         </p>
@@ -22,7 +24,9 @@ const About: React.FC = () => {
       </div>
       <DividerWithArrows />
       <div className="flex flex-col items-center relative">
-        <h2 className="text-2xl font-bold mb-4 text-title">{t("HEADING_2")}</h2>
+        <h2 className="text-3xl font-extrabold mb-8 text-title">
+          {t("HEADING_2")}
+        </h2>
         <p className="text-text mb-4 font-medium text-justify">
           {t("PARAGRAPH_2")}
         </p>

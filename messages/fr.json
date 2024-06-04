@@ -30,6 +30,45 @@
     "LEARN_MORE": "J'explore Plus"
   },
 
+  "BENEFITS": {
+    "TITLE": "Bénéfices",
+
+    "HEADING_1": "Méditation Améliorée",
+    "PARAGRAPH_1": "Notre musique peut approfondir votre pratique de la méditation en favorisant la relaxation, la concentration et la pleine conscience. Les sons apaisants et les fréquences aident à calmer l'esprit, vous permettant d'atteindre un état de paix intérieure profonde et de connexion spirituelle.",
+
+    "HEADING_2": "Soulagement du Stress",
+    "PARAGRAPH_2": "Notre musique peut aider à réduire le stress et l'anxiété en favorisant la relaxation et en apaisant l'esprit. Les mélodies apaisantes et les fréquences créent un environnement tranquille qui encourage l'équilibre émotionnel et la clarté mentale.",
+
+    "HEADING_3": "Guérison Émotionnelle",
+    "PARAGRAPH_3": "En harmonisant avec les fréquences naturelles du corps, notre musique peut soutenir la guérison émotionnelle et le bien-être. Que vous soyez en train de surmonter un deuil, de dépasser un traumatisme, ou de chercher la paix intérieure, nos morceaux peuvent vous aider à naviguer votre parcours émotionnel.",
+
+    "HEADING_4": "Croissance Spirituelle",
+    "PARAGRAPH_4": "Embarquez pour un voyage spirituel transformateur avec notre musique, qui s'inspire de la sagesse ancienne et des enseignements sacrés. Que vous cherchiez l'illumination, la découverte de soi, ou une connexion plus profonde avec le divin, nos morceaux peuvent vous guider sur votre chemin vers la croissance spirituelle."
+  },
+
+  "TESTIMONIALS": {
+    "TITLE": "Témoignages",
+    "DESCRIPTION": "Écoutez ce que nos auditeurs ont à dire sur leur expérience avec Octal Elevation.",
+
+    "HEADING_1": "Profondément Relaxant",
+    "PARAGRAPH_1": "J'utilise la musique d'Octal Elevation pour ma pratique de méditation, et cela a été une véritable révolution. Les mélodies apaisantes et les fréquences m'aident à me détendre et à me concentrer, me permettant d'atteindre un état de méditation plus profond. Je le recommande vivement à tous ceux qui cherchent à améliorer leur expérience de méditation.",
+    "AUTHOR_1": "Sarah K.",
+
+    "HEADING_2": "Soulagement du Stress",
+    "PARAGRAPH_2": "J'ai récemment fait face à beaucoup de stress et d'anxiété, et la musique d'Octal Elevation m'a sauvé la vie. Les mélodies apaisantes et les fréquences m'aident à me détendre et à clarifier mon esprit, me permettant de trouver la paix et la relaxation. Je l'écoute chaque fois que j'ai besoin d'un moment de tranquillité.",
+    "AUTHOR_2": "David L.",
+
+    "HEADING_3": "Guérison Émotionnelle",
+    "PARAGRAPH_3": "Je traverse une période difficile émotionnellement, et la musique d'Octal Elevation a été une source de réconfort et de guérison. Les sons harmonieux et les fréquences résonnent profondément en moi, m'aidant à traiter mes émotions et à trouver du réconfort. Cela a été un outil puissant dans mon parcours de guérison.",
+    "AUTHOR_3": "Emily S."
+  },
+
+  "GET_STARTED": {
+    "TITLE": "Commencer",
+    "DESCRIPTION": "Prêt à élever vos pratiques holistiques avec la puissance d'Octal Elevation ? Commencez votre voyage dès aujourd'hui en explorant nos collections de musique soigneusement sélectionnées pour la méditation, la guérison et le bien-être général.",
+    "BUTTON": "Commencez Votre Voyage"
+  },
+
   "DUALITY_SCIENCE_RELIGION": {
     "TITLE": "Dualité Science - Religion",
     "SCIENCE_TEXT": "La science révèle les complexités de l'univers grâce à des preuves empiriques et à une expérimentation rigoureuse. Elle dévoile les lois de la nature, la structure de la matière et les complexités de la vie. Du niveau atomique aux phénomènes cosmiques, la science fournit une compréhension systématique du monde physique.",
