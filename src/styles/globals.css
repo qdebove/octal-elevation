@@ -15,7 +15,7 @@
 }
 
 .loader {
-  @apply border-t-default;
+  @apply border-t-primary-500;
   animation: spin 1s infinite linear;
 }
 

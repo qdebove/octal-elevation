@@ -7,14 +7,14 @@ const HomeImage: React.FC = () => {
 
   const handleScroll = () => {
     const scrollPosition = window.scrollY;
-    const newOpacity = Math.max(0.30, 1 - scrollPosition / 300); // Adjust the divisor to control the speed of the opacity change
+    const newOpacity = Math.max(0.3, 1 - scrollPosition / 300); // Adjust the divisor to control the speed of the opacity change
     setOpacity(newOpacity);
   };
 
   useEffect(() => {
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 
@@ -29,20 +29,19 @@ const HomeImage: React.FC = () => {
       ></div>
       <div className="relative mx-auto px-4 py-16 flex flex-col justify-center items-center">
         <div className="text-center">
-          <div className="text-title text-3xl sm:text-5xl font-bold mb-4">
+          <div className="text-primary-500 text-3xl sm:text-5xl font-bold mb-4">
             {t("TITLE")}
           </div>
-          <p className="text-black text-md sm:text-xl font-bold mb-8">
+          <p className="text-secondary-500 text-md sm:text-xl font-bold mb-8">
             {t("DESCRIPTION")}
           </p>
         </div>
-        <button className="mt-8 px-6 py-2 bg-button text-background font-bold rounded hover:bg-buttonHover">
+        <button className="mt-8 px-6 py-2 bg-tertiary-500 text-primary-50 font-bold rounded hover:bg-buttonHover">
           {t("EXPLORE_MORE")}
         </button>
       </div>
     </header>
   );
-
 };
 
 export default HomeImage;

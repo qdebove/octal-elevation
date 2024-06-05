@@ -29,7 +29,7 @@ const Header: React.FC = () => {
   };
 
   return (
-    <header className="bg-secondBackground py-6 shadow-md sticky top-0 z-50">
+    <header className="bg-tertiary-200 py-6 shadow-md sticky top-0 z-50">
       <nav className="container mx-auto flex justify-between items-center px-4 md:px-0">
         <div className="text-2xl font-cormorant text-title">{t("TITLE")}</div>
         <ul className="space-x-4 text-subTitle hidden md:flex">
