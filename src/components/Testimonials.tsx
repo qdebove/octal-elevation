@@ -8,48 +8,17 @@ enum Gender {
   FEMALE,
 }
 
-const reviews = [
-  {
-    firstName: "John",
-    lastName: "Dodle",
-    gender: Gender.MALE,
-    review:
-      "Octal Elevation has transformed my meditation practice. The integration of music and holistic principles has brought a new depth to my sessions.",
-  },
-  {
-    firstName: "Jane",
-    lastName: "Smith",
-    gender: Gender.FEMALE,
-    review:
-      "The personalized guidance I received was exceptional. I feel more balanced and connected than ever before.",
-  },
-  {
-    firstName: "Michael",
-    lastName: "Johnson",
-    gender: Gender.MALE,
-    review:
-      "The science and spiritual insights provided by Octal Elevation have opened my eyes to new perspectives. Highly recommended!",
-  },
-  {
-    firstName: "Emily",
-    lastName: "Williams",
-    gender: Gender.FEMALE,
-    review:
-      "I have found a sense of peace and understanding through the teachings of Octal Elevation. It has been a truly enlightening experience.",
-  },
-];
-
 const settings = {
   dots: true,
   infinite: true,
   speed: 500,
-  slidesToShow: 4,
+  slidesToShow: 3,
   slidesToScroll: 1,
   autoplay: true,
   autoplaySpeed: 3000,
   responsive: [
     {
-      breakpoint: 1200,
+      breakpoint: 1500,
       settings: {
         slidesToShow: 2,
         slidesToScroll: 1,
@@ -74,7 +43,7 @@ const Testimonials: React.FC = () => {
 
   return (
     <section className="w-full bg-secondBackground">
-      <div className="container mx-auto px-4 text-center py-16">
+      <div className="container mx-auto px-4 text-center py-16 relative">
         <h2 className="text-4xl font-extrabold mb-8 text-title">
           {t("TITLE")}
         </h2>

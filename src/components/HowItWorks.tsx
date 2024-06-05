@@ -6,8 +6,8 @@ const HowItWorks: React.FC = () => {
   const t = useTranslations("HOW_IT_WORKS");
 
   return (
-    <section className="px-4 py-16 bg-secondBackground px-4">
-      <div className="container mx-auto flex flex-col items-center">
+    <section className="px-4 py-16 bg-secondBackground">
+      <div className="container mx-auto flex flex-col items-center relative">
         <h2 className="text-4xl font-extrabold mb-8 text-title">
           {t("TITLE")}
         </h2>

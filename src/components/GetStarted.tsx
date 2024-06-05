@@ -4,7 +4,7 @@ import React from "react";
 const GetStarted: React.FC = () => {
   const t = useTranslations("GET_STARTED");
   return (
-    <section className="container mx-auto text-center py-16 px-4">
+    <section className="container mx-auto text-center py-16 px-4 relative">
       <h2 className="text-4xl font-extrabold mb-8 text-title text-center">
         {t("TITLE")}
       </h2>

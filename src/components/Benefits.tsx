@@ -16,7 +16,7 @@ const Benefits: React.FC = () => {
   );
 
   return (
-    <section className="px-4 py-16 container mx-auto">
+    <section className="px-4 py-16 container mx-auto relative">
       <h2 className="text-4xl font-extrabold mb-8 text-title text-center">
         {t("TITLE")}
       </h2>
