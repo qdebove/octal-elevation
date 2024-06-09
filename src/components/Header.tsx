@@ -17,6 +17,17 @@ const Header: React.FC = () => {
   const router = useRouter();
   const [currentPath, setCurrentPath] = useState<string>(menuItems[0].path);
   const [isOpen, setIsOpen] = useState<boolean>(false);
+  const [opacity, setOpacity] = useState(0);
+
+  const handleScroll = () => {
+    const scrollTop = window.scrollY;
+    const newOpacity = Math.min(scrollTop / 200, 1);
+    setOpacity(newOpacity);
+  };
+
+  const toggleMenu = () => {
+    setIsOpen(!isOpen);
+  };
 
   useEffect(() => {
     if (router.isReady) {
@@ -24,13 +35,20 @@ const Header: React.FC = () => {
     }
   }, [router.pathname, router.isReady]);
 
-  const toggleMenu = () => {
-    setIsOpen(!isOpen);
-  };
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   return (
-    <header className="bg-tertiary-200 py-6 shadow-md sticky top-0 z-50">
-      <nav className="container mx-auto flex justify-between items-center px-4 md:px-0">
+    <header className="py-6 shadow-md sticky top-0 z-50 flex flex-row justify-center">
+      <div
+        className="absolute left-0 right-0 top-0 bottom-0 bg-tertiary-50 transition-opacity duration-300 z-0"
+        style={{ opacity }}
+      ></div>
+      <nav className="container flex justify-between md:justify-around items-center px-4 relative z-10">
         <div className="text-2xl font-cormorant text-title">{t("TITLE")}</div>
         <ul className="space-x-4 text-subTitle hidden md:flex">
           {menuItems.map((item) => (
@@ -69,7 +87,7 @@ const Header: React.FC = () => {
         </div>
       </nav>
       <div
-        className={`absolute left-0 right-0 md:hidden bg-secondBackground px-4 pt-4 pb-6 transform transition-transform duration-300 ${
+        className={`absolute left-0 right-0 md:hidden bg-secondBackground px-4 pt-4 pb-6 transform transition-transform duration-300 z-10 ${
           isOpen ? "translate-y-0" : "-top-10 -translate-y-full"
         }`}
       >

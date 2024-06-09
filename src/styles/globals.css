@@ -15,7 +15,7 @@
 }
 
 .loader {
-  @apply border-t-primary-500;
+  /*@apply border-t-primary-500;*/
   animation: spin 1s infinite linear;
 }
 
@@ -25,4 +25,58 @@
 
 .slick-next {
   right: 0;
+}
+
+.pastel-decorations {
+  position: relative;
+  z-index: 1;
+}
+
+.pastel-decorations::before,
+.pastel-decorations::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 182, 193, 0.5); /* Light pastel pink */
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.pastel-decorations::before {
+  top: -20px;
+  left: -20px;
+  animation: move 5s infinite alternate;
+}
+
+.pastel-decorations::after {
+  bottom: -20px;
+  right: 20px;
+  background: rgba(173, 216, 230, 0.5); /* Light pastel blue */
+  animation: move 5s infinite alternate-reverse;
+}
+
+@keyframes move {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(30px, 30px);
+  }
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+@keyframes moveBackground {
+  0% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
 }

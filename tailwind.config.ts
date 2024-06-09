@@ -8,6 +8,13 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        quicksand: ["Quicksand", "sans-serif"],
+      },
+      backgroundImage: {
+        customGradient:
+          "linear-gradient(135deg, #fffbf3 0%, #fff3da 50%, #ffede5 100%)",
+      },
       colors: {
         primary: {
           50: "#e7edf0",
@@ -98,6 +105,14 @@ const config: Config = {
           800: "#002546",
         },
       },
+      animation: {
+        moveBackground: "moveBackground 50s linear infinite",
+      },
+    },
+  },
+  variants: {
+    extend: {
+      animation: ["responsive"],
     },
   },
   plugins: [],
