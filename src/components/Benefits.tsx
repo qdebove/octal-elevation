@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import React, { useMemo } from "react";
-import { FaSpa } from "react-icons/fa";
+import { FaArrowDown, FaSpa } from "react-icons/fa";
 import { GiHealing, GiMeditation, GiTreeGrowth } from "react-icons/gi";
 
 const Benefits: React.FC = () => {
@@ -16,26 +16,30 @@ const Benefits: React.FC = () => {
   );
 
   return (
-    <section className="px-4 py-16 container mx-auto relative">
-      <h2 className="text-4xl font-extrabold mb-8 text-title text-center">
+    <section className="px-4 py-16 container mx-auto relative pastel-decorations-2">
+      <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
         {t("TITLE")}
       </h2>
       <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
         {data.map(([icon1, icon2], index) => (
-          <div key={index} className="p-6 bg-background rounded-lg shadow-lg">
-            <div className="flex flex-row justify-center">
+          <div key={index} className="p-6 bg-background rounded-lg shadow-lg shadow-tertiary-300">
+            <div className="flex flex-row justify-center text-tertiary-600">
               {icon1}
               <h3 className="text-2xl font-cormorant text-title mx-2">
                 {t(`HEADING_${index + 1}`)}
               </h3>
               {icon2}
             </div>
-            <p className="text-lg text-subTitle mt-2 text-justify">
+            <p className="text-lg text-secondary-600 mt-2 text-justify">
               {t(`PARAGRAPH_${index + 1}`)}
             </p>
           </div>
         ))}
       </div>
+      <button className="mx-auto mt-8 px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
+          <span>{t("LEARN_MORE")}</span>
+          <FaArrowDown />
+        </button>
     </section>
   );
 };

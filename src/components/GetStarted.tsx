@@ -4,15 +4,15 @@ import React from "react";
 const GetStarted: React.FC = () => {
   const t = useTranslations("GET_STARTED");
   return (
-    <section className="container mx-auto text-center py-16 px-4 relative">
-      <h2 className="text-4xl font-extrabold mb-8 text-title text-center">
+    <section className="container mx-auto text-center py-16 px-4 relative pastel-decorations-2">
+      <h2 className="text-4xl text-primary-500 font-extrabold mb-8 text-center">
         {t("TITLE")}
       </h2>
-      <p className="text-lg text-subTitle mt-4 text-justify">
+      <p className="text-lg text-secondary-600 mt-4 text-justify">
         {t("DESCRIPTION")}
       </p>
       <div className="mt-8 flex justify-center">
-        <button className="px-6 py-2 bg-button text-background font-bold rounded hover:bg-buttonHover">
+        <button className="mt-16 mx-auto px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
           {t("BUTTON")}
         </button>
       </div>

@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import React, { useMemo } from "react";
+import { FaArrowDown } from "react-icons/fa";
 import { LiaFemaleSolid, LiaMaleSolid } from "react-icons/lia";
 import Slider from "react-slick";
 
@@ -42,19 +43,20 @@ const Testimonials: React.FC = () => {
   );
 
   return (
-    <section className="w-full bg-secondBackground">
-      <div className="container mx-auto px-4 text-center py-16 relative">
-        <h2 className="text-4xl font-extrabold mb-8 text-title">
+    <section className="w-full relative py-16">
+      <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-75 rounded-lg -z-10"></div>
+      <div className="container mx-auto px-4 text-center pastel-decorations-2">
+        <h2 className="text-4xl text-primary-500 font-extrabold mb-8 text-title">
           {t("TITLE")}
         </h2>
-        <p className="text-lg text-subTitle mt-2 text-center">
+        <p className="text-lg text-subTitle mt-2 text-center text-secondary-600">
           {t("DESCRIPTION")}
         </p>
         <Slider {...settings}>
           {reviews.map((review, index) => (
             <div key={index} className="p-4">
-              <div className="bg-defaultBackground p-8 rounded-lg shadow-md">
-                <div className="flex flex-row items-center mb-4">
+              <div className="bg-defaultBackground p-8 rounded-lg shadow-md shadow-tertiary-300">
+                <div className="flex flex-row items-center mb-4 text-tertiary-600">
                   {review === Gender.MALE ? (
                     <LiaMaleSolid size={24} />
                   ) : (
@@ -66,10 +68,10 @@ const Testimonials: React.FC = () => {
                     </h3>
                   </div>
                 </div>
-                <p className="text-text text-justify mb-4">
+                <p className="text-text text-justify mb-4 text-secondary-600">
                   {t(`PARAGRAPH_${index + 1}`)}
                 </p>
-                <p className="text-text text-end text-sm">
+                <p className="text-text text-end text-sm text-primary-500">
                   {t(`AUTHOR_${index + 1}`)}
                 </p>
               </div>
@@ -77,6 +79,10 @@ const Testimonials: React.FC = () => {
           ))}
         </Slider>
       </div>
+      <button className="mt-16 mx-auto px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
+          <span>{t("LEARN_MORE")}</span>
+          <FaArrowDown />
+        </button>
     </section>
   );
 };

@@ -37,7 +37,6 @@ const Home: React.FC = () => {
           }}
         ></div>
         <HomeImage />
-        {/* <About /> */}
         <HowItWorks />
         <Benefits />
         <Testimonials />

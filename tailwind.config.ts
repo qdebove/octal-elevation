@@ -106,7 +106,7 @@ const config: Config = {
         },
       },
       animation: {
-        moveBackground: "moveBackground 50s linear infinite",
+        moveBackground: "moveBackground 120s linear infinite",
       },
     },
   },
