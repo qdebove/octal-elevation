@@ -40,7 +40,6 @@ const Home: React.FC = () => {
         <HowItWorks />
         <Benefits />
         <Testimonials />
-
         <GetStarted />
       </main>
     </div>

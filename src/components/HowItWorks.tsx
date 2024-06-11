@@ -14,39 +14,39 @@ const HowItWorks: React.FC = () => {
           {t("TITLE")}
         </h2>
 
-        <div className="flex flex-col items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
+        <div className="flex flex-col justify-around items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
           <Image
             width={200}
             height={200}
             src="/images/transparent_circle_how_it_works_1.png"
             alt="Illustration 1"
-            className="mb-4 w-1/2 md:order-1"
+            className="mb-4 w-1/4 md:order-1"
           />
           <p className="text-lg text-secondary-600 text-justify md:w-1/2 md:order-2 md:pl-4">
             {t("PARAGRAPH_1")}
           </p>
         </div>
 
-        <div className="flex flex-col items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
+        <div className="flex flex-col justify-around items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
           <Image
             width={200}
             height={200}
             src="/images/transparent_how_it_works_2.png"
             alt="Illustration 2"
-            className="mb-4 w-1/2 md:order-2"
+            className="mb-4 w-1/4 md:order-2"
           />
           <p className="text-lg text-secondary-600 text-justify md:w-1/2 md:order-1 md:pr-4">
             {t("PARAGRAPH_2")}
           </p>
         </div>
 
-        <div className="flex flex-col items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
+        <div className="flex flex-col justify-around items-center p-4 mt-4 md:flex-row md:items-center md:space-x-4">
           <Image
             width={200}
             height={200}
             src="/images/transparent_how_it_works_3.png"
             alt="Illustration 3"
-            className="mb-4 w-1/2 md:order-1"
+            className="mb-4 w-1/4 md:order-1"
           />
           <p className="text-lg text-secondary-600 text-justify md:w-1/2 md:order-2 md:pl-4">
             {t("PARAGRAPH_3")}

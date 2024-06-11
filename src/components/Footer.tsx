@@ -5,7 +5,7 @@ import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
 const Footer: React.FC = () => {
   const t = useTranslations("HOME_IMAGE");
   return (
-    <footer className="bg-footer text-white pt-16 pb-8 sticky">
+    <footer className="bg-primary-100 text-primary-600 pt-16 pb-8 sticky">
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row justify-between items-center mb-8">
           <div className="mb-4 md:mb-0">

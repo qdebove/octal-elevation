@@ -1,10 +1,9 @@
 {
   "MENU_ITEMS": {
     "HOME": "Home",
+    "MUSICS": "Musics",
+    "CONTACT_US": "Contact Us",
     "ABOUT": "About",
-    "HOW_IT_WORKS": "How It Works",
-    "BENEFITS": "Benefits",
-    "TESTIMONIALS": "Testimonials",
     "GET_STARTED": "Get Started",
     "TITLE": "Octal Elevation"
   },
@@ -16,7 +15,6 @@
   },
 
   "ABOUT": {
-    "TITLE": "About Octal Elevation",
     "HEADING_1": "Holistic Education",
     "PARAGRAPH_1": "Octal Elevation is rooted in the profound significance of the number 8, weaving together spiritual and scientific concepts to create a unique auditory experience. Our music is designed to resonate with the body's natural frequencies, enhancing meditation and energy healing practices.",
 
@@ -63,12 +61,21 @@
 
     "HEADING_3": "Emotional Healing",
     "PARAGRAPH_3": "I've been going through a tough time emotionally, and Octal Elevation's music has been a source of comfort and healing. The harmonious sounds and frequencies resonate with me on a deep level, helping me process my emotions and find solace. It's been a powerful tool in my healing journey.",
-    "AUTHOR_3": "Emily S."
+    "AUTHOR_3": "Emily S.",
+
+    "LEARN_MORE": "I Start My Journey"
   },
 
   "GET_STARTED": {
     "TITLE": "Get Started",
     "DESCRIPTION": "Ready to elevate your holistic practices with the power of Octal Elevation? Start your journey today by exploring our curated music collections tailored for meditation, healing, and overall well-being.",
+
+    "HEADING_1": "Holistic Education",
+    "PARAGRAPH_1": "Octal Elevation is rooted in the profound significance of the number 8, weaving together spiritual and scientific concepts to create a unique auditory experience. Our music is designed to resonate with the body's natural frequencies, enhancing meditation and energy healing practices.",
+
+    "HEADING_2": "Personalized Guidance",
+    "PARAGRAPH_2": "Inspired by various disciplines, including Buddhism's Noble Eightfold Path, Timothy Leary's eight-circuit model of consciousness, and the vibrational frequency of Earth, we aim to elevate your meditative and healing experiences to new heights.",
+
     "BUTTON": "Start Your Journey"
   },
 

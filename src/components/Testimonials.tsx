@@ -43,13 +43,13 @@ const Testimonials: React.FC = () => {
   );
 
   return (
-    <section className="w-full relative py-16">
+    <section className="w-full relative py-16 min-h-screen flex flex-col justify-around">
       <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-75 rounded-lg -z-10"></div>
       <div className="container mx-auto px-4 text-center pastel-decorations-2">
         <h2 className="text-4xl text-primary-500 font-extrabold mb-8 text-title">
           {t("TITLE")}
         </h2>
-        <p className="text-lg text-subTitle mt-2 text-center text-secondary-600">
+        <p className="text-lg text-subTitle mt-2 text-center text-secondary-600 mb-16">
           {t("DESCRIPTION")}
         </p>
         <Slider {...settings}>
@@ -80,9 +80,9 @@ const Testimonials: React.FC = () => {
         </Slider>
       </div>
       <button className="mt-16 mx-auto px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
-          <span>{t("LEARN_MORE")}</span>
-          <FaArrowDown />
-        </button>
+        <span>{t("LEARN_MORE")}</span>
+        <FaArrowDown />
+      </button>
     </section>
   );
 };

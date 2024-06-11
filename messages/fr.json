@@ -1,10 +1,9 @@
 {
   "MENU_ITEMS": {
     "HOME": "Accueil",
+    "MUSICS": "Musiques",
+    "CONTACT_US": "Contactez-Nous",
     "ABOUT": "À Propos",
-    "HOW_IT_WORKS": "Comment Ça Marche",
-    "BENEFITS": "Avantages",
-    "TESTIMONIALS": "Témoignages",
     "GET_STARTED": "Commencer",
     "TITLE": "Élévation Octale"
   },
@@ -16,7 +15,6 @@
   },
 
   "ABOUT": {
-    "TITLE": "À Propos d'Élévation Octale",
     "HEADING_1": "Éducation Holistique",
     "PARAGRAPH_1": "Élévation Octale est ancrée dans la signification profonde du nombre 8, entrelaçant des concepts spirituels et scientifiques pour créer une expérience auditive unique. Notre musique est conçue pour résonner avec les fréquences naturelles du corps, améliorant les pratiques de méditation et de guérison énergétique.",
 
@@ -64,12 +62,21 @@
 
     "HEADING_3": "Guérison Émotionnelle",
     "PARAGRAPH_3": "Je traverse une période difficile émotionnellement, et la musique d'Octal Elevation a été une source de réconfort et de guérison. Les sons harmonieux et les fréquences résonnent profondément en moi, m'aidant à traiter mes émotions et à trouver du réconfort. Cela a été un outil puissant dans mon parcours de guérison.",
-    "AUTHOR_3": "Emily S."
+    "AUTHOR_3": "Emily S.",
+
+    "LEARN_MORE": "Je commence mon voyage"
   },
 
   "GET_STARTED": {
     "TITLE": "Commencer",
     "DESCRIPTION": "Prêt à élever vos pratiques holistiques avec la puissance d'Octal Elevation ? Commencez votre voyage dès aujourd'hui en explorant nos collections de musique soigneusement sélectionnées pour la méditation, la guérison et le bien-être général.",
+
+    "HEADING_1": "Éducation Holistique",
+    "PARAGRAPH_1": "Élévation Octale est ancrée dans la signification profonde du nombre 8, entrelaçant des concepts spirituels et scientifiques pour créer une expérience auditive unique. Notre musique est conçue pour résonner avec les fréquences naturelles du corps, améliorant les pratiques de méditation et de guérison énergétique.",
+
+    "HEADING_2": "Guidance Personnalisée",
+    "PARAGRAPH_2": "Inspirés par diverses disciplines, y compris le Noble Chemin Octuple du Bouddhisme, le modèle à huit circuits de la conscience de Timothy Leary, et la fréquence vibratoire de la Terre, nous visons à élever vos expériences de méditation et de guérison à de nouveaux sommets.",
+
     "BUTTON": "Commencez Votre Voyage"
   },
 

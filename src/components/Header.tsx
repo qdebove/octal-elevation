@@ -5,11 +5,9 @@ import { useEffect, useState } from "react";
 
 const menuItems = [
   { name: "HOME", path: "/" },
+  { name: "MUSICS", path: "/musics" },
+  { name: "CONTACT_US", path: "/contact-us" },
   { name: "ABOUT", path: "/about" },
-  { name: "HOW_IT_WORKS", path: "/science" },
-  { name: "BENEFITS", path: "/religion" },
-  { name: "TESTIMONIALS", path: "/med-and-psy" },
-  { name: "GET_STARTED", path: "/products" },
 ];
 
 const Header: React.FC = () => {

@@ -16,13 +16,16 @@ const Benefits: React.FC = () => {
   );
 
   return (
-    <section className="px-4 py-16 container mx-auto relative pastel-decorations-2">
+    <section className="px-4 py-16 container mx-auto relative min-h-screen flex flex-col justify-around">
       <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
         {t("TITLE")}
       </h2>
       <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
         {data.map(([icon1, icon2], index) => (
-          <div key={index} className="p-6 bg-background rounded-lg shadow-lg shadow-tertiary-300">
+          <div
+            key={index}
+            className="p-6 bg-background rounded-lg shadow-lg shadow-tertiary-300"
+          >
             <div className="flex flex-row justify-center text-tertiary-600">
               {icon1}
               <h3 className="text-2xl font-cormorant text-title mx-2">
@@ -37,9 +40,9 @@ const Benefits: React.FC = () => {
         ))}
       </div>
       <button className="mx-auto mt-8 px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
-          <span>{t("LEARN_MORE")}</span>
-          <FaArrowDown />
-        </button>
+        <span>{t("LEARN_MORE")}</span>
+        <FaArrowDown />
+      </button>
     </section>
   );
 };

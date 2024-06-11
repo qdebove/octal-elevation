@@ -1,18 +1,18 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState } from "react";
 
 const BackgroundSectionWithScrollEffect: React.FC = () => {
   const [opacity, setOpacity] = useState(1);
 
   const handleScroll = () => {
     const scrollPosition = window.scrollY;
-    const newOpacity = Math.max(0.15, 1 - scrollPosition / 300); // Adjust the divisor to control the speed of the opacity change
+    const newOpacity = Math.max(0.15, 1 - scrollPosition / 300);
     setOpacity(newOpacity);
   };
 
   useEffect(() => {
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
     return () => {
-      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 
