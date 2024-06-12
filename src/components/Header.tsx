@@ -85,8 +85,8 @@ const Header: React.FC = () => {
         </div>
       </nav>
       <div
-        className={`absolute left-0 right-0 md:hidden bg-secondBackground px-4 pt-4 pb-6 transform transition-transform duration-300 z-10 ${
-          isOpen ? "translate-y-0" : "-top-10 -translate-y-full"
+        className={`absolute left-0 right-0 md:hidden bg-tertiary-50 px-4 pt-4 pb-6 transform transition-transform duration-300 z-10 ${
+          isOpen ? "translate-y-0 top-20" : "-top-40 -translate-y-full"
         }`}
       >
         <ul className="flex flex-col space-y-4 text-subTitle">
