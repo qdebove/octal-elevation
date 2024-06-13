@@ -7,11 +7,11 @@ import Testimonials from "@/components/Testimonials";
 import { useTranslations } from "next-intl";
 
 const Home: React.FC = () => {
-  const t = useTranslations('HOME');
+  const t = useTranslations();
 
   return (
-    <MainContainer backgroundImage="home_background_2.png" pageTitle={t('TITLE')}>
-      <HomeImage />
+    <MainContainer backgroundImage="home_background_2.png" pageTitle={t('HOME.TITLE')}>
+      <HomeImage title={t('HOME_IMAGE.TITLE')} description={t('HOME_IMAGE.DESCRIPTION')} exploreMore={t('HOME_IMAGE.EXPLORE_MORE')}/>
       <HowItWorks />
       <Benefits />
       <Testimonials />

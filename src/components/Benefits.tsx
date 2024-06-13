@@ -24,7 +24,7 @@ const Benefits: React.FC = () => {
         {data.map(([icon1, icon2], index) => (
           <div
             key={index}
-            className="p-6 bg-background rounded-lg shadow-lg shadow-tertiary-300"
+            className="p-6 bg-white bg-opacity-70 rounded-lg shadow-lg shadow-tertiary-300"
           >
             <div className="flex flex-row justify-center text-tertiary-600">
               {icon1}

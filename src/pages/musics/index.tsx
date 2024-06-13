@@ -1,9 +1,14 @@
+import HomeImage from "@/components/HomeImage";
 import MainContainer from "@/components/MainContainer";
+import { useTranslations } from "next-intl";
+import { FaBed, FaBrain, FaHeart, FaLeaf, FaMusic, FaSpa, FaSun, FaTree } from "react-icons/fa";
 
 const musicCategories = [
   {
     title: "Healing Harmonies",
     description: "Soothing melodies designed to facilitate healing and relaxation.",
+    icon: <FaHeart size={24} />,
+    image: "/images/healing_harmonies.jpg",
     tracks: [
       { name: "Gentle Waves", link: "#" },
       { name: "Healing Touch", link: "#" }
@@ -12,6 +17,8 @@ const musicCategories = [
   {
     title: "Meditative Melodies",
     description: "Deep, reflective tracks to enhance your meditation practice.",
+    icon: <FaSpa size={24} />,
+    image: "/images/meditative_melodies.jpg",
     tracks: [
       { name: "Zen Garden", link: "#" },
       { name: "Inner Peace", link: "#" }
@@ -20,6 +27,8 @@ const musicCategories = [
   {
     title: "Chakra Balancing Tunes",
     description: "Music tailored to balance and align your chakras.",
+    icon: <FaLeaf size={24} />,
+    image: "/images/chakra_balancing.jpg",
     tracks: [
       { name: "Root Awakening", link: "#" },
       { name: "Heart Harmony", link: "#" }
@@ -28,6 +37,8 @@ const musicCategories = [
   {
     title: "Energy Elevation",
     description: "Vibrant, uplifting music to boost your energy levels.",
+    icon: <FaSun size={24} />,
+    image: "/images/energy_elevation.jpg",
     tracks: [
       { name: "Morning Sunshine", link: "#" },
       { name: "Joyful Awakening", link: "#" }
@@ -36,6 +47,8 @@ const musicCategories = [
   {
     title: "Sleep Serenity",
     description: "Tracks designed to guide you into a restful sleep.",
+    icon: <FaBed size={24} />,
+    image: "/images/sleep_serenity.jpg",
     tracks: [
       { name: "Dream Weaver", link: "#" },
       { name: "Moonlight Sonata", link: "#" }
@@ -44,6 +57,8 @@ const musicCategories = [
   {
     title: "Focus Frequencies",
     description: "Music to enhance concentration and productivity.",
+    icon: <FaBrain size={24} />,
+    image: "/images/focus_frequencies.jpg",
     tracks: [
       { name: "Study Flow", link: "#" },
       { name: "Creative Focus", link: "#" }
@@ -52,6 +67,8 @@ const musicCategories = [
   {
     title: "Nature's Symphony",
     description: "Immersive nature sounds blended with gentle music.",
+    icon: <FaTree size={24} />,
+    image: "/images/natures_symphony.jpg",
     tracks: [
       { name: "Forest Whisper", link: "#" },
       { name: "Ocean Embrace", link: "#" }
@@ -60,6 +77,8 @@ const musicCategories = [
   {
     title: "Mindful Moments",
     description: "Short tracks perfect for quick mindfulness breaks.",
+    icon: <FaMusic size={24} />,
+    image: "/images/mindful_moments.jpg",
     tracks: [
       { name: "Breath of Life", link: "#" },
       { name: "Peaceful Pause", link: "#" }
@@ -68,25 +87,35 @@ const musicCategories = [
 ];
 
 const ProductsPage = () => {
+  const t = useTranslations("MUSICS");
   return (
     <MainContainer backgroundImage="musics_background.png" pageTitle="Octal Music">
+      <HomeImage title={t('TITLE')} description={t('DESCRIPTION')} exploreMore={t('EXPLORE_MORE')} />
+
       <section className="px-4 py-16 relative min-h-screen flex flex-col justify-center items-center">
-      <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-75 rounded-lg -z-10"></div>
-        <header className="text-center mb-12">
-          <h1 className="text-4xl font-cormorant text-title mb-4">Elevate Your Experience with Octal Music</h1>
-          <p className="text-lg text-subTitle">Explore our collection of music designed to enhance holistic health and meditation.</p>
-        </header>
-        <main>
+        <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-75 rounded-lg -z-10"></div>
+
+        <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
+          {t("MUSICS_TITLE")}
+        </h2>
+
+        <main className="w-full max-w-6xl">
           {musicCategories.map((category, index) => (
-            <section key={index} className="mb-12">
-              <h2 className="text-3xl font-cormorant text-title mb-2">{category.title}</h2>
-              <p className="text-base text-text mb-4">{category.description}</p>
+            <section key={index} className="mb-12 bg-white bg-opacity-70 p-6 rounded-lg shadow-lg shadow-tertiary-300">
+              <div className="flex items-center mb-4 text-tertiary-600">
+                {category.icon}
+                <h2 className="text-3xl  ml-2">{category.title}</h2>
+              </div>
+              <p className="text-base text-primary-600 mb-4">{category.description}</p>
+              <div className="mb-4">
+                <img src={category.image} alt={category.title} className="w-full h-48 object-cover rounded-lg shadow-sm" />
+              </div>
               <ul>
                 {category.tracks.map((track, trackIndex) => (
                   <li key={trackIndex} className="mb-2">
                     <a
                       href={track.link}
-                      className="text-button hover:text-buttonHover transition-colors"
+                      className="text-secondary-600 hover:text-secondary-800 transition-colors"
                     >
                       {track.name}
                     </a>
@@ -110,3 +139,37 @@ export async function getStaticProps(context: { locale: string }) {
     },
   };
 }
+
+
+/*
+<MainContainer backgroundImage="musics_background.png" pageTitle="Octal Music">
+
+      <HomeImage title={t('TITLE')} description={t('DESCRIPTION')} exploreMore={t('EXPLORE_MORE')}/>
+
+
+      <section className="px-4 py-16 relative min-h-screen flex flex-col justify-center items-center">
+        <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-75 rounded-lg -z-10"></div>
+       
+        <main>
+          {musicCategories.map((category, index) => (
+            <section key={index} className="mb-12">
+              <h2 className="text-3xl font-cormorant text-title mb-2">{category.title}</h2>
+              <p className="text-base text-text mb-4">{category.description}</p>
+              <ul>
+                {category.tracks.map((track, trackIndex) => (
+                  <li key={trackIndex} className="mb-2">
+                    <a
+                      href={track.link}
+                      className="text-button hover:text-buttonHover transition-colors"
+                    >
+                      {track.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </main>
+      </section>
+    </MainContainer>
+*/
