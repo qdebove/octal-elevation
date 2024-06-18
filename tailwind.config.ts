@@ -113,7 +113,7 @@ const config: Config = {
       keyframes: {
         heartbeat: {
           '0%, 100%': { transform: 'scale(1)' },
-          '12.5%': { transform: 'scale(0.95)' },
+          '12.5%': { transform: 'scale(0.97)' },
           '25%': { transform: 'scale(1)' },
         },
         ripple: {
@@ -121,7 +121,7 @@ const config: Config = {
           '12.5%': { transform: 'scale(4)', opacity: '0'},
           '100%': { transform: 'scale(0)', opacity: '0'  },
         },
-      }
+      },
     },
   },
   variants: {

@@ -1,7 +1,9 @@
 
+
 export default function Test() {
   return (
-    <div className="relative flex justify-center items-center bg-primary-500 p-10 animate-heartbeat">
+    <div className="relative flex justify-center items-center p-10">
+      <div className="absolute left-0 right-0 top-0 bottom-0 bg-primary-500 animate-heartbeat"></div>
       <div className="relative z-10">
         <h1 className="text-white text-3xl">Heartbeat Effect Section</h1>
         <p className="text-white">This section has a smooth, slow heartbeat effect with a ripple in the center.</p>

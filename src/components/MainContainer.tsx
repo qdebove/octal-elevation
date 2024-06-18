@@ -7,13 +7,17 @@ type MainContainerProps = {
   pageTitle: string;
 };
 
+const MAX_OPACITY = 0.8;
+
 export default function MainContainer({children, backgroundImage, pageTitle}: MainContainerProps) {
-  const [opacity, setOpacity] = useState(0.8);
+  const [opacity, setOpacity] = useState(MAX_OPACITY);
+  const [animate, setAnimate] = useState(true);
 
   const handleScroll = () => {
     const scrollPosition = window.scrollY;
-    const newOpacity = Math.max(0.3, 0.8 - scrollPosition / 300);
+    const newOpacity = Math.max(0.3, MAX_OPACITY - scrollPosition / 300);
     setOpacity(newOpacity);
+    setAnimate(newOpacity === MAX_OPACITY);
   };
 
   useEffect(() => {
@@ -32,7 +36,7 @@ export default function MainContainer({children, backgroundImage, pageTitle}: Ma
       <main className="mx-auto md:px-0 overflow-x-hidden">
         <div
           id="background"
-          className="fixed bg-center bg-no-repeat bg-cover inset-0 lg:bg-fixed lg:animate-none animate-moveBackground"
+          className={`fixed bg-center bg-no-repeat bg-cover inset-0 lg:bg-fixed lg:animate-none animate-moveBackground ${!animate && 'stop-animation'}`}
           style={{
             opacity: opacity,
             backgroundImage: `url(/images/${backgroundImage})`,

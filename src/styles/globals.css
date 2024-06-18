@@ -119,6 +119,10 @@
   }
 }
 
+.stop-animation {
+  animation-play-state: paused;
+}
+
 .ripple {
   @apply animate-ripple;
   

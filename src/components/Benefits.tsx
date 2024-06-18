@@ -24,11 +24,11 @@ const Benefits: React.FC = () => {
         {data.map(([icon1, icon2], index) => (
           <div
             key={index}
-            className="p-6 bg-white bg-opacity-70 rounded-lg shadow-lg shadow-tertiary-300"
-          >
-            <div className="flex flex-row justify-center text-tertiary-600">
+            className="relative p-6 rounded-lg shadow-lg shadow-tertiary-300 z-10">
+            <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-100 rounded-lg -z-10"></div>
+            <div className="flex flex-row justify-center text-tertiary-600 items-center">
               {icon1}
-              <h3 className="text-2xl font-cormorant text-title mx-2">
+              <h3 className="text-2xl mx-2 text-center">
                 {t(`HEADING_${index + 1}`)}
               </h3>
               {icon2}
