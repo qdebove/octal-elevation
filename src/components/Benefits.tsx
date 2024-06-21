@@ -1,3 +1,4 @@
+import Card from "@/layouts/Card";
 import { useTranslations } from "next-intl";
 import React, { useMemo } from "react";
 import { FaArrowDown, FaSpa } from "react-icons/fa";
@@ -22,13 +23,10 @@ const Benefits: React.FC = () => {
       </h2>
       <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
         {data.map(([icon1, icon2], index) => (
-          <div
-            key={index}
-            className="relative p-6 rounded-lg shadow-lg shadow-tertiary-300 z-10">
-            <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-100 rounded-lg -z-10"></div>
+          <Card animate={true} key={index}>
             <div className="flex flex-row justify-center text-tertiary-600 items-center">
               {icon1}
-              <h3 className="text-2xl mx-2 text-center">
+              <h3 className="text-xl font-bold mx-2 text-center">
                 {t(`HEADING_${index + 1}`)}
               </h3>
               {icon2}
@@ -36,7 +34,7 @@ const Benefits: React.FC = () => {
             <p className="text-lg text-secondary-600 mt-2 text-justify">
               {t(`PARAGRAPH_${index + 1}`)}
             </p>
-          </div>
+          </Card>
         ))}
       </div>
       <button className="mx-auto mt-8 px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">

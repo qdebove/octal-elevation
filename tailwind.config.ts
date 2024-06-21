@@ -108,13 +108,19 @@ const config: Config = {
       animation: {
         moveBackground: "moveBackground 120s linear infinite",
         heartbeat: 'heartbeat 8s infinite ease-in-out',
+        reverse_heartbeat: 'reverse_heartbeat 8s infinite ease-in-out',
         ripple: 'ripple 8s ease-out infinite',
       },
       keyframes: {
         heartbeat: {
           '0%, 100%': { transform: 'scale(1)' },
-          '12.5%': { transform: 'scale(0.97)' },
+          '12.5%': { transform: 'scale(0.98)' },
           '25%': { transform: 'scale(1)' },
+        },
+        reverse_heartbeat: {
+          '0%, 100%': { transform: 'scale(1)' },
+          '12.5%': { transform: 'scale(1.02)' },
+          '25%': { transform: 'scale(1)' }
         },
         ripple: {
           '0%': { transform: 'scale(0)', opacity: '1' },

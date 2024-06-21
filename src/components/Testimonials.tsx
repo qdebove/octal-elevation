@@ -1,3 +1,4 @@
+import Card from "@/layouts/Card";
 import { useTranslations } from "next-intl";
 import React, { useMemo } from "react";
 import { FaArrowDown } from "react-icons/fa";
@@ -54,28 +55,26 @@ const Testimonials: React.FC = () => {
         </p>
         <Slider {...settings}>
           {reviews.map((review, index) => (
-            <div key={index} className="p-4">
-              <div className="bg-defaultBackground p-8 rounded-lg shadow-md shadow-tertiary-300">
-                <div className="flex flex-row items-center mb-4 text-tertiary-600">
-                  {review === Gender.MALE ? (
-                    <LiaMaleSolid size={24} />
-                  ) : (
-                    <LiaFemaleSolid size={24} />
-                  )}
-                  <div className="mx-auto">
-                    <h3 className="text-xl font-bold italic">
-                      {t(`HEADING_${index + 1}`)}
-                    </h3>
-                  </div>
+            <Card key={index} animate={true} customClassContainer={'m-2'}>
+              <div className="flex flex-row items-center mb-4 text-tertiary-600">
+                {review === Gender.MALE ? (
+                  <LiaMaleSolid size={24} />
+                ) : (
+                  <LiaFemaleSolid size={24} />
+                )}
+                <div className="mx-auto">
+                  <h3 className="text-xl font-bold italic">
+                    {t(`HEADING_${index + 1}`)}
+                  </h3>
                 </div>
-                <p className="text-text text-justify mb-4 text-secondary-600">
-                  {t(`PARAGRAPH_${index + 1}`)}
-                </p>
-                <p className="text-text text-end text-sm text-primary-500">
-                  {t(`AUTHOR_${index + 1}`)}
-                </p>
               </div>
-            </div>
+              <p className="text-lg text-justify mb-4 text-secondary-600">
+                {t(`PARAGRAPH_${index + 1}`)}
+              </p>
+              <p className="text-lg text-end text-primary-500">
+                {t(`AUTHOR_${index + 1}`)}
+              </p>
+            </Card>
           ))}
         </Slider>
       </div>
@@ -88,3 +87,27 @@ const Testimonials: React.FC = () => {
 };
 
 export default Testimonials;
+/*
+<div key={index} className="p-4 animate-heartbeat">
+  <div className="bg-customGradient p-8 rounded-lg shadow-md shadow-tertiary-300">
+    <div className="flex flex-row items-center mb-4 text-tertiary-600">
+      {review === Gender.MALE ? (
+        <LiaMaleSolid size={24} />
+      ) : (
+        <LiaFemaleSolid size={24} />
+      )}
+      <div className="mx-auto">
+        <h3 className="text-xl font-bold italic">
+          {t(`HEADING_${index + 1}`)}
+        </h3>
+      </div>
+    </div>
+    <p className="text-lg text-justify mb-4 text-secondary-600">
+      {t(`PARAGRAPH_${index + 1}`)}
+    </p>
+    <p className="text-lg text-end text-primary-500">
+      {t(`AUTHOR_${index + 1}`)}
+    </p>
+  </div>
+</div>
+*/
