@@ -1,4 +1,3 @@
-import Card from "@/layouts/Card";
 import { useTranslations } from "next-intl";
 import React, { useMemo } from "react";
 import { FaArrowDown, FaSpa } from "react-icons/fa";
@@ -17,7 +16,7 @@ const Benefits: React.FC = () => {
   );
 
   return (
-    <section className="relative px-4 py-16 min-h-screen flex flex-col justify-around z-10">
+    <section className="relative px-4 py-16 container mx-auto min-h-screen flex flex-col justify-around">
       <div className="absolute left-0 right-0 top-0 bottom-0 bg-white opacity-75 rounded-lg -z-10"></div>
       <div className="container mx-auto relative pastel-decorations-2">
         <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
@@ -25,7 +24,11 @@ const Benefits: React.FC = () => {
         </h2>
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
           {data.map(([icon1, icon2], index) => (
-            <Card animate={true} key={index}>
+            <div
+              key={index}
+              className="relative p-6 rounded-lg shadow-lg shadow-tertiary-300 z-10"
+            >
+              <div className="absolute left-0 right-0 top-0 bottom-0 bg-customGradient opacity-100 rounded-lg -z-10 animate-reverse_heartbeat"></div>
               <div className="flex flex-row justify-center text-tertiary-600 items-center">
                 {icon1}
                 <h3 className="text-xl font-bold mx-2 text-center">
@@ -36,7 +39,7 @@ const Benefits: React.FC = () => {
               <p className="text-lg text-secondary-600 mt-2 text-justify">
                 {t(`PARAGRAPH_${index + 1}`)}
               </p>
-            </Card>
+            </div>
           ))}
         </div>
         <button className="mx-auto mt-8 px-6 py-2 bg-tertiary-500 text-white font-bold rounded hover:bg-buttonHover flex items-center space-x-2">
