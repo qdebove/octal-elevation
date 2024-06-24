@@ -1,6 +1,7 @@
 import Benefits from "@/components/Benefits";
 import GetStarted from "@/components/GetStarted";
 import HomeImage from "@/components/HomeImage";
+import HorizontalDelimiterTrebleClef from "@/components/HorizontalDelimiterTrebleClef";
 import HowItWorks from "@/components/HowItWorks";
 import MainContainer from "@/components/MainContainer";
 import Testimonials from "@/components/Testimonials";
@@ -12,9 +13,13 @@ const Home: React.FC = () => {
   return (
     <MainContainer backgroundImage="home_background_2.png" pageTitle={t('HOME.TITLE')}>
       <HomeImage title={t('HOME_IMAGE.TITLE')} description={t('HOME_IMAGE.DESCRIPTION')} exploreMore={t('HOME_IMAGE.EXPLORE_MORE')}/>
+      <HorizontalDelimiterTrebleClef/>
       <HowItWorks />
+      <HorizontalDelimiterTrebleClef/>
       <Benefits />
+      <HorizontalDelimiterTrebleClef/>
       <Testimonials />
+      <HorizontalDelimiterTrebleClef/>
       <GetStarted />
     </MainContainer>
   );
