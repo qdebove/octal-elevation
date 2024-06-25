@@ -155,6 +155,26 @@
     "EXPLORE_MORE": "Explore More"
   },
 
+  "MUSIC_LIST": {
+    "TITLE": "Octal Music Examples",
+    "HEALING_HARMONIES_TITLE": "Healing Harmonies",
+    "HEALING_HARMONIES_DESCRIPTION": "Soothing melodies designed to facilitate healing and relaxation.",
+    "MEDITATIVE_MELODIES_TITLE": "Meditative Melodies",
+    "MEDITATIVE_MELODIES_DESCRIPTION": "Deep, reflective tracks to enhance your meditation practice.",
+    "CHAKRA_BALANCING_TUNES_TITLE": "Chakra Balancing Tunes",
+    "CHAKRA_BALANCING_TUNES_DESCRIPTION": "Music tailored to balance and align your chakras.",
+    "ENERGY_ELEVATION_TITLE": "Energy Elevation",
+    "ENERGY_ELEVATION_DESCRIPTION": "Vibrant, uplifting music to boost your energy levels.",
+    "SLEEP_SERENITY_TITLE": "Sleep Serenity",
+    "SLEEP_SERENITY_DESCRIPTION": "Tracks designed to guide you into a restful sleep.",
+    "FOCUS_FREQUENCIES_TITLE": "Focus Frequencies",
+    "FOCUS_FREQUENCIES_DESCRIPTION": "Music to enhance concentration and productivity.",
+    "NATURES_SYMPHONY_TITLE": "Nature's Symphony",
+    "NATURES_SYMPHONY_DESCRIPTION": "Immersive nature sounds blended with gentle music.",
+    "MINDFUL_MOMENTS_TITLE": "Mindful Moments",
+    "MINDFUL_MOMENTS_DESCRIPTION": "Short tracks perfect for quick mindfulness breaks."
+  },
+
   "CONTACT_US": {
     "TITLE": "Contactez-nous",
     "SUBTITLE": "Pour des questions, des collaborations ou plus d'informations sur Élévation Octale, veuillez remplir le formulaire ci-dessous. Nous avons hâte de vous entendre!",

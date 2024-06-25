@@ -43,7 +43,7 @@ const Testimonials: React.FC = () => {
   );
 
   return (
-    <section className="w-full relative py-16 min-h-screen flex flex-col justify-around z-10">
+    <section className="w-full relative py-16 min-h-screen flex flex-col justify-around z-10 mx-4">
       <div className="absolute left-0 right-0 top-0 bottom-0 bg-white opacity-75 rounded-lg -z-10"></div>
       <div className="container mx-auto px-4 text-center pastel-decorations-2">
         <h2 className="text-4xl text-primary-500 font-extrabold mb-8 text-title">

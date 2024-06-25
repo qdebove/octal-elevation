@@ -108,52 +108,30 @@
     "UR_TEXT": "Alignez-vous avec la vibration de la Terre à 8 Hertz et la frontière entre les ondes cérébrales alpha et theta, favorisant des états de méditation plus profonds et une conscience accrue."
   },
 
-  "OCTAL_ELEVATION_AND_SCIENCE": "Élévation octale et la Science",
-
-  "BF_TITLE": "Fréquences des Ondes Cérébrales",
-  "BF_DESC": "Les fréquences des ondes cérébrales sont mesurées en Hertz (Hz), avec différentes fréquences correspondant à différents états d'esprit. La fréquence de 8Hz est particulièrement notable car elle marque la frontière entre les ondes alpha, associées à des états détendus mais alertes, et les ondes theta, associées à une relaxation profonde, à la méditation et au sommeil léger.",
-
-  "ER_TITLE": "Résonance de la Terre",
-  "ER_DESC": "Les résonances de Schumann sont un ensemble de pics de spectre dans la partie extrêmement basse fréquence (ELF) du spectre du champ électromagnétique terrestre. Ces résonances sont créées par les éclairs et ont une fréquence fondamentale d'environ 7,83Hz, très proche de 8Hz. Cette fréquence est parfois considérée comme le battement naturel de la Terre.",
-
-  "AN_TITLE": "Numéro Atomique",
-  "AN_DESC": "L'oxygène, avec le numéro atomique 8, est un élément crucial pour la vie sur Terre. Il constitue environ 21% de l'atmosphère terrestre et est essentiel au processus de respiration cellulaire chez la plupart des organismes vivants. Le nombre 8 représente cet élément critique de la chimie de la vie.",
-
-  "MS_TITLE": "Structure Moléculaire",
-  "MS_DESC": "La règle de l'octet est un principe fondamental en chimie qui suggère que les atomes sont plus stables lorsqu'ils ont huit électrons dans leur couche externe. Cette règle explique le comportement de liaison de nombreux éléments, soulignant l'importance du nombre 8 en chimie moléculaire.",
-
-  "OCTAL_ELEVATION_AND_RELIGION": "Élévation octale et la Religion",
-
-  "NEP_TITLE": "Noble Sentier Octuple dans le Bouddhisme",
-  "NEP_DESC": "Le Noble Sentier Octuple se compose de huit pratiques : vue juste, résolution juste, parole juste, conduite juste, mode de vie juste, effort juste, pleine conscience juste et samadhi juste. C'est un guide pour le développement éthique et mental dans le but de libérer les individus des attachements et des illusions.",
-
-  "RR_TITLE": "Résurrection et Renaissance dans le Christianisme",
-  "RR_DESC": "Le nombre 8 symbolise les nouveaux commencements, la résurrection et la vie éternelle dans la théologie chrétienne. Il représente le jour de la résurrection de Jésus et signifie le début d'une nouvelle alliance et d'une nouvelle création.",
-
-  "AIH_TITLE": "Ashtalakshmi dans l'Hindouisme",
-  "AIH_DESC": "Les Ashtalakshmi sont huit manifestations de Lakshmi, la déesse de la richesse. Elles incluent Adi Lakshmi (prospérité primordiale), Dhana Lakshmi (richesse), Dhanya Lakshmi (céréales alimentaires), Gaja Lakshmi (éléphants, symbolisant la royauté et le pouvoir), Santana Lakshmi (progéniture), Veera Lakshmi (courage), Vidya Lakshmi (connaissance) et Vijaya Lakshmi (victoire).",
-
-  "BMJ_TITLE": "Brit Milah (Circoncision) dans le Judaïsme",
-  "BMJ_DESC": "Brit Milah est une cérémonie religieuse juive de circoncision masculine pratiquée par un mohel le huitième jour de la vie d'un nourrisson mâle. Cette pratique est un signe de l'alliance entre Dieu et les descendants d'Abraham.",
-
-  "OCTAL_ELEVATION_AND_MEDICINE": "Élévation octale et la Médecine",
-
-  "TLC_TITLE": "Les 8 Circuits de Conscience de Timothy Leary",
-  "TLC_DESC": "Le psychologue Timothy Leary a développé un modèle de conscience à 8 circuits, décrivant différents niveaux de conscience humaine et de développement cognitif. Ces circuits vont des instincts de survie de base à des états de conscience supérieure et de conscience spirituelle. Le modèle fournit un cadre pour comprendre le comportement humain et le potentiel de croissance psychologique.",
-
-  "8HZCR_TITLE": "8Hz et Régénération Cellulaire",
-  "8HZCR_DESC": "La fréquence de 8Hz a été trouvée pour favoriser la régénération et la guérison cellulaires. Des études suggèrent que l'exposition à cette fréquence peut améliorer les processus de guérison naturels du corps, aidant potentiellement à la réparation et à la récupération des tissus.",
-
-  "8HZBE_TITLE": "8Hz et Entraînement des Ondes Cérébrales",
-  "8HZBE_DESC": "Les techniques d'entraînement des ondes cérébrales, telles que les battements binauraux, utilisent des fréquences de 8Hz pour synchroniser les ondes cérébrales. Cela peut aider à induire un état méditatif, à réduire le stress et à améliorer la clarté mentale. La fréquence de 8Hz est particulièrement efficace pour améliorer la relaxation et la concentration mentale.",
-
-  "8HZEB_TITLE": "8Hz et Équilibre Émotionnel",
-  "8HZEB_DESC": "L'exposition à des fréquences de 8Hz a été liée à une amélioration de l'équilibre émotionnel et à une réduction du stress. Cette fréquence peut aider à réguler l'humeur, à réduire l'anxiété et à promouvoir un sentiment de bien-être. Elle est souvent utilisée dans des contextes thérapeutiques pour soutenir la santé émotionnelle.",
-
   "MUSICS": {
     "TITLE": "Élevez votre expérience avec la musique octale",
     "DESCRIPTION": "Explorez notre collection de musique conçue pour améliorer la santé holistique et la méditation. Chaque morceau est soigneusement conçu pour résonner avec les fréquences naturelles de votre corps, favorisant la relaxation, la concentration et la croissance spirituelle.",
     "EXPLORE_MORE": "Explorer Plus"
+  },
+
+  "MUSIC_LIST": {
+    "TITLE": "Exemples de Musiques Octales",
+    "HEALING_HARMONIES_TITLE": "Harmonies de Guérison",
+    "HEALING_HARMONIES_DESCRIPTION": "Mélodies apaisantes conçues pour faciliter la guérison et la relaxation.",
+    "MEDITATIVE_MELODIES_TITLE": "Mélodies Méditatives",
+    "MEDITATIVE_MELODIES_DESCRIPTION": "Morceaux profonds et réfléchis pour améliorer votre pratique de la méditation.",
+    "CHAKRA_BALANCING_TUNES_TITLE": "Musiques d'Équilibrage des Chakras",
+    "CHAKRA_BALANCING_TUNES_DESCRIPTION": "Musique conçue pour équilibrer et aligner vos chakras.",
+    "ENERGY_ELEVATION_TITLE": "Élévation Énergétique",
+    "ENERGY_ELEVATION_DESCRIPTION": "Musique vibrante et stimulante pour augmenter vos niveaux d'énergie.",
+    "SLEEP_SERENITY_TITLE": "Sérénité du Sommeil",
+    "SLEEP_SERENITY_DESCRIPTION": "Morceaux conçus pour vous guider vers un sommeil réparateur.",
+    "FOCUS_FREQUENCIES_TITLE": "Fréquences de Concentration",
+    "FOCUS_FREQUENCIES_DESCRIPTION": "Musique pour améliorer la concentration et la productivité.",
+    "NATURES_SYMPHONY_TITLE": "Symphonie de la Nature",
+    "NATURES_SYMPHONY_DESCRIPTION": "Sons immersifs de la nature mélangés à de la musique douce.",
+    "MINDFUL_MOMENTS_TITLE": "Moments de Pleine Conscience",
+    "MINDFUL_MOMENTS_DESCRIPTION": "Morceaux courts parfaits pour des pauses de pleine conscience rapides."
   },
 
   "CONTACT_US": {
