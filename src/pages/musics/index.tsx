@@ -20,8 +20,10 @@ const ProductsPage = () => {
 
       <MusicList/>
 
+      <HorizontalDelimiterTrebleClef/>
 
-      <section className="px-4 py-16 relative min-h-screen flex flex-col justify-center items-center bg-white rounded-lg shadow-lg mt-16">
+
+      <section className="px-4 py-16 relative min-h-screen flex flex-col justify-center items-center bg-white rounded-lg shadow-lg">
           <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
             Create Your Custom Music
           </h2>

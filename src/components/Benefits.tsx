@@ -16,7 +16,7 @@ const Benefits: React.FC = () => {
   );
 
   return (
-    <section className="relative px-4 py-16 container mx-auto min-h-screen flex flex-col justify-around">
+    <section className="relative py-16 container mx-auto min-h-screen flex flex-col justify-around">
       <div className="absolute left-0 right-0 top-0 bottom-0 bg-white opacity-75 rounded-lg -z-10"></div>
       <div className="container mx-auto relative pastel-decorations-2">
         <h2 className="text-4xl font-extrabold mb-8 text-primary-500 text-center">
