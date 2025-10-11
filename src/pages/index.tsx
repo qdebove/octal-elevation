@@ -246,20 +246,20 @@ export default function Home() {
               <h1 className="mt-6 text-4xl leading-tight text-white md:text-6xl">
                 L’univers de l’Élévation Octale
               </h1>
-              <p className="mt-6 max-w-2xl text-lg text-slate-300">
+              <p className="mt-6 max-w-2xl text-lg text-slate-200/90 leading-relaxed">
                 Le huit n’est pas un nombre : c’est une porte. Derrière elle se déploie une médecine de la résonance où
                 neurosciences, traditions orientales et poésie vibratoire s’unissent autour des 8 Hz.
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <a
                   href="#octaves"
-                  className="inline-flex items-center justify-center rounded-full border border-emerald-400/60 bg-emerald-500/10 px-6 py-3 text-sm font-semibold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/20"
+                  className="inline-flex items-center justify-center rounded-full border border-emerald-400/60 bg-emerald-400/15 px-6 py-3 text-sm font-semibold text-emerald-100 transition hover:border-emerald-300 hover:bg-emerald-400/25"
                 >
                   Explorer les Octaves
                 </a>
                 <a
                   href="#pratiques"
-                  className="inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-emerald-300 hover:text-emerald-200"
+                  className="inline-flex items-center justify-center rounded-full border border-white/25 px-6 py-3 text-sm font-semibold text-slate-100 transition hover:border-emerald-300 hover:text-emerald-100"
                 >
                   Découvrir les Rituels
                 </a>
@@ -267,9 +267,9 @@ export default function Home() {
               <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                 {heroStats.map((item) => (
                   <div key={item.label} className="glass-panel">
-                    <p className="text-xs uppercase tracking-[0.3em] text-slate-300/80">{item.label}</p>
+                    <p className="text-xs uppercase tracking-[0.3em] text-slate-200/80">{item.label}</p>
                     <p className="mt-4 text-3xl font-semibold text-white">{item.value}</p>
-                    <p className="mt-2 text-sm text-slate-300">{item.detail}</p>
+                    <p className="mt-2 text-sm text-slate-200/90 leading-relaxed">{item.detail}</p>
                   </div>
                 ))}
               </div>
@@ -278,12 +278,12 @@ export default function Home() {
               <div className="absolute -right-10 top-10 h-40 w-40 rounded-full bg-emerald-500/20 blur-3xl" />
               <div className="absolute -bottom-8 left-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-cyan-500/10 blur-3xl" />
               <div className="relative space-y-6">
-                <p className="text-sm uppercase tracking-[0.6em] text-emerald-300/70">MANIFESTE 1978</p>
-                <p className="text-xl text-slate-100">
+                <p className="text-sm uppercase tracking-[0.6em] text-emerald-200/70">MANIFESTE 1978</p>
+                <p className="text-xl text-slate-50 leading-relaxed">
                   « À 8 Hz, le cerveau retrouve le rythme originel du cosmos : ni veille, ni sommeil, mais pure résonance. »
                 </p>
-                <p className="text-sm text-slate-400">— Aelios Karenth, Les Portes de la Fréquence</p>
-                <div className="mt-8 space-y-4 text-sm text-slate-300">
+                <p className="text-sm text-slate-200/80">— Aelios Karenth, Les Portes de la Fréquence</p>
+                <div className="mt-8 space-y-4 text-sm text-slate-200/90 leading-relaxed">
                   <div className="flex items-start gap-3">
                     <span className="mt-1 inline-flex h-2 w-2 rounded-full bg-emerald-400" />
                     <p>
@@ -316,7 +316,7 @@ export default function Home() {
             <div className="space-y-6">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Origines</p>
               <h2 className="text-3xl text-white md:text-4xl">Une science née de la rencontre des mondes</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Entre 1975 et 1982, l’Élévation Octale tisse un dialogue inédit entre psychédélisme post-Leary, recherche
                 neuro-musicale et traditions orientales. Le huit devient langage universel : passerelle du corps vers la
                 conscience.
@@ -324,13 +324,13 @@ export default function Home() {
               <div className="grid gap-6 sm:grid-cols-2">
                 <div className="rounded-3xl border border-emerald-500/30 bg-emerald-500/5 p-6">
                   <h3 className="text-xl text-emerald-200">Élévation</h3>
-                  <p className="mt-3 text-sm text-emerald-100/90">
+                  <p className="mt-3 text-sm text-emerald-50/90 leading-relaxed">
                     Mouvement ascensionnel du souffle, de la synapse et de l’esprit : la quête d’une fréquence commune.
                   </p>
                 </div>
                 <div className="rounded-3xl border border-cyan-500/30 bg-cyan-500/5 p-6">
                   <h3 className="text-xl text-cyan-200">Octale</h3>
-                  <p className="mt-3 text-sm text-cyan-100/90">
+                  <p className="mt-3 text-sm text-cyan-50/90 leading-relaxed">
                     Base 8, onde de 8 Hz, octet informatique : convergence des mathématiques et du mystère vibratoire.
                   </p>
                 </div>
@@ -338,7 +338,7 @@ export default function Home() {
             </div>
             <div className="glass-panel space-y-6">
               <h3 className="text-xl text-white">Chronologie 1975 – 1982</h3>
-              <div className="space-y-5 text-sm text-slate-300">
+              <div className="space-y-5 text-sm text-slate-200/90 leading-relaxed">
                 <div>
                   <p className="font-semibold text-emerald-200">Genève</p>
                   <p>Expériences sur les ondes cérébrales : synchronisation alpha-thêta à 8 Hz.</p>
@@ -368,7 +368,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center space-y-4">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Symbolique du huit</p>
               <h2 className="text-3xl text-white md:text-4xl">Une boucle qui réunit tous les mondes</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Le huit est lemniscate, octave et résurrection. Il relie les traditions, la science et la musique dans un
                 cycle où l’esprit retourne à l’unité sur un plan supérieur.
               </p>
@@ -377,7 +377,7 @@ export default function Home() {
               {foundations.map((item) => (
                 <div key={item.domain} className="glass-panel h-full">
                   <p className="text-sm uppercase tracking-[0.3em] text-emerald-300/80">{item.domain}</p>
-                  <p className="mt-4 text-sm text-slate-300">{item.symbol}</p>
+                  <p className="mt-4 text-sm text-slate-200/90 leading-relaxed">{item.symbol}</p>
                 </div>
               ))}
             </div>
@@ -389,7 +389,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center space-y-4">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Les huit sphères vibratoires</p>
               <h2 className="text-3xl text-white md:text-4xl">Les Octaves de l’Être</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Inspirées des circuits de conscience de Timothy Leary, les octaves octalistes guident l’ascension du corps
                 vers la Porte Infinie. Chaque niveau est une fréquence, une couleur sonore, un archétype.
               </p>
@@ -400,7 +400,7 @@ export default function Home() {
                   <p className="text-sm uppercase tracking-[0.3em] text-emerald-300/80">Niveau {octave.level}</p>
                   <h3 className="mt-3 text-2xl text-white">{octave.title}</h3>
                   <p className="mt-2 text-sm text-emerald-200">{octave.frequency}</p>
-                  <p className="mt-4 text-sm text-slate-300">{octave.focus}</p>
+                  <p className="mt-4 text-sm text-slate-200/90 leading-relaxed">{octave.focus}</p>
                 </div>
               ))}
             </div>
@@ -413,7 +413,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center space-y-4">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Rituels thérapeutiques</p>
               <h2 className="text-3xl text-white md:text-4xl">Pratiques pour accorder l’être</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Les Accordeurs orchestrent des expériences immersives où chaque respiration devient vecteur de guérison.
               </p>
             </div>
@@ -426,8 +426,8 @@ export default function Home() {
                       {practice.duration}
                     </span>
                   </div>
-                  <p className="mt-4 text-sm text-slate-300">{practice.description}</p>
-                  <p className="mt-3 text-sm text-emerald-200/80">{practice.intention}</p>
+                  <p className="mt-4 text-sm text-slate-200/90 leading-relaxed">{practice.description}</p>
+                  <p className="mt-3 text-sm text-emerald-100/80 leading-relaxed">{practice.intention}</p>
                 </div>
               ))}
             </div>
@@ -439,7 +439,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center space-y-4">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Figures</p>
               <h2 className="text-3xl text-white md:text-4xl">Les lignées de la Porte Octale</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Visionnaires, musiciennes et communautés : ils ont ouvert, chanté et gardé le passage vers la fréquence
                 originelle.
               </p>
@@ -450,10 +450,10 @@ export default function Home() {
                   <div>
                     <p className="text-sm uppercase tracking-[0.3em] text-emerald-300/80">{figure.epithet}</p>
                     <h3 className="mt-2 text-2xl text-white">{figure.name}</h3>
-                    <p className="text-xs uppercase tracking-[0.3em] text-slate-400">{figure.years}</p>
+                    <p className="text-xs uppercase tracking-[0.3em] text-slate-200/70">{figure.years}</p>
                   </div>
-                  <p className="text-sm text-emerald-200/80">{figure.role}</p>
-                  <p className="text-sm text-slate-300">{figure.description}</p>
+                  <p className="text-sm text-emerald-100/80 leading-relaxed">{figure.role}</p>
+                  <p className="text-sm text-slate-200/90 leading-relaxed">{figure.description}</p>
                 </div>
               ))}
             </div>
@@ -466,11 +466,11 @@ export default function Home() {
             <div className="space-y-6">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Vision</p>
               <h2 className="text-3xl text-white md:text-4xl">Philosophie de la résonance</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 L’Élévation Octale n’est pas fuite du monde, mais transmutation. Le corps devient instrument, l’âme
                 musicienne, et la fréquence, fil conducteur entre matière et cosmos.
               </p>
-              <ul className="space-y-4 text-sm text-slate-300">
+              <ul className="space-y-4 text-sm text-slate-200/90 leading-relaxed">
                 {visionPoints.map((point) => (
                   <li key={point} className="flex items-start gap-3">
                     <span className="mt-1 inline-flex h-2.5 w-2.5 flex-shrink-0 rounded-full bg-emerald-400" />
@@ -482,9 +482,9 @@ export default function Home() {
             <div className="glass-panel space-y-6">
               {quotes.map((item) => (
                 <blockquote key={item.quote} className="space-y-3 border-l-2 border-emerald-500/40 pl-6">
-                  <p className="text-lg text-slate-100">« {item.quote} »</p>
-                  <p className="text-sm text-emerald-200/80">{item.author}</p>
-                  <p className="text-xs uppercase tracking-[0.3em] text-slate-500">{item.source}</p>
+                  <p className="text-lg text-slate-50 leading-relaxed">« {item.quote} »</p>
+                  <p className="text-sm text-emerald-100/80">{item.author}</p>
+                  <p className="text-xs uppercase tracking-[0.3em] text-slate-200/70">{item.source}</p>
                 </blockquote>
               ))}
             </div>
@@ -496,7 +496,7 @@ export default function Home() {
             <div className="mx-auto max-w-3xl text-center space-y-4">
               <p className="text-xs uppercase tracking-[0.4em] text-emerald-300/80">Héritage</p>
               <h2 className="text-3xl text-white md:text-4xl">Une onde qui se propage</h2>
-              <p className="text-lg text-slate-300">
+              <p className="text-lg text-slate-200/90 leading-relaxed">
                 Des laboratoires genevois aux écoles de musicothérapie contemporaines, l’onde octale continue de vibrer et
                 d’inspirer.
               </p>
@@ -515,7 +515,7 @@ export default function Home() {
                       <div className="glass-panel">
                         <p className="text-sm uppercase tracking-[0.3em] text-emerald-300/80">{step.year}</p>
                         <h3 className="mt-2 text-xl text-white">{step.title}</h3>
-                        <p className="mt-3 text-sm text-slate-300">{step.description}</p>
+                        <p className="mt-3 text-sm text-slate-200/90 leading-relaxed">{step.description}</p>
                       </div>
                     </div>
                     <div className="hidden sm:flex sm:w-1/2 sm:items-center sm:justify-center">
@@ -531,20 +531,20 @@ export default function Home() {
         <section className="relative">
           <div className="section-wrapper text-center space-y-6">
             <h2 className="text-3xl text-white md:text-4xl">Prêt·e à accorder ta fréquence ?</h2>
-            <p className="mx-auto max-w-2xl text-lg text-slate-300">
+            <p className="mx-auto max-w-2xl text-lg text-slate-200/90 leading-relaxed">
               Rejoins le Cercle Octal pour un Bain Octal d’initiation ou une exploration personnalisée des huit sphères.
               Les Accordeurs t’accompagnent vers la cohérence cœur-cerveau.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <a
                 href="mailto:contact@elevation-octale.org"
-                className="inline-flex items-center justify-center rounded-full border border-emerald-400/70 bg-emerald-500/10 px-8 py-3 text-sm font-semibold text-emerald-200 transition hover:border-emerald-300 hover:bg-emerald-500/20"
+                className="inline-flex items-center justify-center rounded-full border border-emerald-400/70 bg-emerald-400/15 px-8 py-3 text-sm font-semibold text-emerald-100 transition hover:border-emerald-300 hover:bg-emerald-400/25"
               >
                 Écrire aux Accordeurs
               </a>
               <a
                 href="#origines"
-                className="inline-flex items-center justify-center rounded-full border border-white/20 px-8 py-3 text-sm font-semibold text-slate-200 transition hover:border-emerald-300 hover:text-emerald-200"
+                className="inline-flex items-center justify-center rounded-full border border-white/25 px-8 py-3 text-sm font-semibold text-slate-100 transition hover:border-emerald-300 hover:text-emerald-100"
               >
                 Replonger dans le lore
               </a>
