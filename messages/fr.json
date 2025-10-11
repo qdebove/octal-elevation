@@ -1,118 +1,661 @@
 {
-  "MENU_ITEMS": {
-    "HOME": "Accueil",
-    "SCIENCE": "Science",
-    "RELIGION": "Religion",
-    "MEDICINE_AND_PSYCHOLOGY": "Médecine et Psychologie",
-    "PRODUCTS": "Produits",
-    "CONTACT_US": "Contactez-Nous",
-    "ABOUT": "À Propos"
-  },
-
-  "HOME_IMAGE": {
-    "TITLE": "Élévation Octale",
-    "DESCRIPTION": "Votre chemin vers la santé holistique et la croissance spirituelle"
-  },
-
-  "MAIN": {
-    "HEADING_1": "Éducation Holistique",
-    "PARAGRAPH_1": "Plongez dans la symphonie d'Élévation Octale, où la musique s'harmonise avec la guérison holistique pour créer un sanctuaire pour l'esprit, le corps et l'âme. Ancré dans le nombre sacré 8, notre programme entrelace sagesse ancienne et science moderne. Explorez les 8 niveaux de conscience, résonnez avec la vibration de la Terre à 8 Hertz et embrassez le pouvoir transformateur de l'essence atomique de l'oxygène. Embarquez pour un voyage à travers le Noble Sentier Octuple et vivez une renaissance dans le rythme spirituel de la vie. Révélez une existence équilibrée et enrichie grâce à notre éducation holistique.",
-
-    "HEADING_2": "Guidance Personnalisée",
-    "PARAGRAPH_2": "Chez Élévation Octale, votre chemin vers le bien-être holistique est unique. Notre guidance personnalisée est une mélodie sur mesure, adaptée à votre parcours individuel. Traversez les 8 circuits de conscience, du battement primal de la survie biologique aux notes éthérées de l'illumination psycho-atomique. Chaque session est une symphonie sur mesure, mêlant musique personnalisée, pratiques méditatives et soutien individuel. Alignez-vous avec l'harmonie universelle du 8, débloquant votre plus haut potentiel et atteignant une transformation profonde. Laissez-nous être votre guide dans cet extraordinaire voyage de découverte de soi."
-  },
-
-  "DUALITY_SCIENCE_RELIGION": {
-    "TITLE": "Dualité Science - Religion",
-    "SCIENCE_TEXT": "La science révèle les complexités de l'univers grâce à des preuves empiriques et à une expérimentation rigoureuse. Elle dévoile les lois de la nature, la structure de la matière et les complexités de la vie. Du niveau atomique aux phénomènes cosmiques, la science fournit une compréhension systématique du monde physique.",
-    "RELIGION_TEXT": "La religion offre des perspectives profondes sur les dimensions spirituelles et morales de l'existence humaine. Elle fournit un cadre pour comprendre le but de la vie, la nature du divin et le chemin vers l'accomplissement spirituel. À travers les textes sacrés, les rituels et les enseignements, la religion enrichit notre compréhension du monde métaphysique.",
-    "MEDICINE_PSYCHOLOGY_TEXT": "La médecine explore le potentiel de la fréquence de 8Hz pour améliorer la régénération cellulaire et promouvoir la guérison. Les applications thérapeutiques de cette fréquence vont de la réduction du stress à l'amélioration des fonctions cognitives, soutenant ainsi la santé et le bien-être général. La psychologie se penche sur l'impact de la fréquence de 8Hz sur l'esprit humain. De l'induction d'états méditatifs et de l'équilibre émotionnel aux 8 circuits de conscience de Timothy Leary, cette fréquence offre des perspectives profondes sur le développement cognitif et émotionnel.",
-    "MORE_INFO": "Plus d'Informations"
-  },
-
-  "DISCOVER_MORE": {
-    "TITLE": "Découvrez Plus",
-
-    "TPOE_TITLE": "La Puissance des Huit",
-    "TPOE_TEXT": "Élévation octale s'inspire de la signification mystique du nombre 8, intégrant sagesse ancienne et science moderne pour une expérience de guérison holistique.",
-
-    "MH_TITLE": "Harmonie Musicale",
-    "MH_TEXT": "La musique est au cœur d'Élévation octale, améliorant les sessions de guérison énergétique, la méditation et les pratiques de santé holistique avec ses mélodies apaisantes et transformatrices.",
-
-    "CE_TITLE": "Évolution Consciente",
-    "CE_TEXT": "Explorez les 8 circuits de conscience de Timothy Leary, vous guidant à travers un voyage évolutif allant de la survie de base à l'illumination spirituelle profonde.",
-
-    "UR_TITLE": "Résonance Universelle",
-    "UR_TEXT": "Alignez-vous avec la vibration de la Terre à 8 Hertz et la frontière entre les ondes cérébrales alpha et theta, favorisant des états de méditation plus profonds et une conscience accrue."
-  },
-
-  "OCTAL_ELEVATION_AND_SCIENCE": "Élévation octale et la Science",
-
-  "BF_TITLE": "Fréquences des Ondes Cérébrales",
-  "BF_DESC": "Les fréquences des ondes cérébrales sont mesurées en Hertz (Hz), avec différentes fréquences correspondant à différents états d'esprit. La fréquence de 8Hz est particulièrement notable car elle marque la frontière entre les ondes alpha, associées à des états détendus mais alertes, et les ondes theta, associées à une relaxation profonde, à la méditation et au sommeil léger.",
-
-  "ER_TITLE": "Résonance de la Terre",
-  "ER_DESC": "Les résonances de Schumann sont un ensemble de pics de spectre dans la partie extrêmement basse fréquence (ELF) du spectre du champ électromagnétique terrestre. Ces résonances sont créées par les éclairs et ont une fréquence fondamentale d'environ 7,83Hz, très proche de 8Hz. Cette fréquence est parfois considérée comme le battement naturel de la Terre.",
-
-  "AN_TITLE": "Numéro Atomique",
-  "AN_DESC": "L'oxygène, avec le numéro atomique 8, est un élément crucial pour la vie sur Terre. Il constitue environ 21% de l'atmosphère terrestre et est essentiel au processus de respiration cellulaire chez la plupart des organismes vivants. Le nombre 8 représente cet élément critique de la chimie de la vie.",
-
-  "MS_TITLE": "Structure Moléculaire",
-  "MS_DESC": "La règle de l'octet est un principe fondamental en chimie qui suggère que les atomes sont plus stables lorsqu'ils ont huit électrons dans leur couche externe. Cette règle explique le comportement de liaison de nombreux éléments, soulignant l'importance du nombre 8 en chimie moléculaire.",
-
-  "OCTAL_ELEVATION_AND_RELIGION": "Élévation octale et la Religion",
-
-  "NEP_TITLE": "Noble Sentier Octuple dans le Bouddhisme",
-  "NEP_DESC": "Le Noble Sentier Octuple se compose de huit pratiques : vue juste, résolution juste, parole juste, conduite juste, mode de vie juste, effort juste, pleine conscience juste et samadhi juste. C'est un guide pour le développement éthique et mental dans le but de libérer les individus des attachements et des illusions.",
-
-  "RR_TITLE": "Résurrection et Renaissance dans le Christianisme",
-  "RR_DESC": "Le nombre 8 symbolise les nouveaux commencements, la résurrection et la vie éternelle dans la théologie chrétienne. Il représente le jour de la résurrection de Jésus et signifie le début d'une nouvelle alliance et d'une nouvelle création.",
-
-  "AIH_TITLE": "Ashtalakshmi dans l'Hindouisme",
-  "AIH_DESC": "Les Ashtalakshmi sont huit manifestations de Lakshmi, la déesse de la richesse. Elles incluent Adi Lakshmi (prospérité primordiale), Dhana Lakshmi (richesse), Dhanya Lakshmi (céréales alimentaires), Gaja Lakshmi (éléphants, symbolisant la royauté et le pouvoir), Santana Lakshmi (progéniture), Veera Lakshmi (courage), Vidya Lakshmi (connaissance) et Vijaya Lakshmi (victoire).",
-
-  "BMJ_TITLE": "Brit Milah (Circoncision) dans le Judaïsme",
-  "BMJ_DESC": "Brit Milah est une cérémonie religieuse juive de circoncision masculine pratiquée par un mohel le huitième jour de la vie d'un nourrisson mâle. Cette pratique est un signe de l'alliance entre Dieu et les descendants d'Abraham.",
-
-  "OCTAL_ELEVATION_AND_MEDICINE": "Élévation octale et la Médecine",
-
-  "TLC_TITLE": "Les 8 Circuits de Conscience de Timothy Leary",
-  "TLC_DESC": "Le psychologue Timothy Leary a développé un modèle de conscience à 8 circuits, décrivant différents niveaux de conscience humaine et de développement cognitif. Ces circuits vont des instincts de survie de base à des états de conscience supérieure et de conscience spirituelle. Le modèle fournit un cadre pour comprendre le comportement humain et le potentiel de croissance psychologique.",
-
-  "8HZCR_TITLE": "8Hz et Régénération Cellulaire",
-  "8HZCR_DESC": "La fréquence de 8Hz a été trouvée pour favoriser la régénération et la guérison cellulaires. Des études suggèrent que l'exposition à cette fréquence peut améliorer les processus de guérison naturels du corps, aidant potentiellement à la réparation et à la récupération des tissus.",
-
-  "8HZBE_TITLE": "8Hz et Entraînement des Ondes Cérébrales",
-  "8HZBE_DESC": "Les techniques d'entraînement des ondes cérébrales, telles que les battements binauraux, utilisent des fréquences de 8Hz pour synchroniser les ondes cérébrales. Cela peut aider à induire un état méditatif, à réduire le stress et à améliorer la clarté mentale. La fréquence de 8Hz est particulièrement efficace pour améliorer la relaxation et la concentration mentale.",
-
-  "8HZEB_TITLE": "8Hz et Équilibre Émotionnel",
-  "8HZEB_DESC": "L'exposition à des fréquences de 8Hz a été liée à une amélioration de l'équilibre émotionnel et à une réduction du stress. Cette fréquence peut aider à réguler l'humeur, à réduire l'anxiété et à promouvoir un sentiment de bien-être. Elle est souvent utilisée dans des contextes thérapeutiques pour soutenir la santé émotionnelle.",
-
-  "CONTACT_US": {
-    "TITLE": "Contactez-Nous",
-    "SUBTITLE": "Pour toute demande de renseignements, collaboration ou pour plus d'informations sur Octal Elevation, veuillez remplir le formulaire ci-dessous. Nous avons hâte de vous lire !",
-    "NAME": "Nom",
-    "EMAIL": "Email",
-    "SUBJECT": "Sujet",
-    "MESSAGE": "Message",
-    "SUBMIT": "Envoyer le Message",
-    "SUCCESS_MESSAGE": "Merci pour votre message ! Nous vous contacterons bientôt.",
-
-    "ERRORS": {
-      "NAME_REQUIRED": "Veuillez entrer votre nom.",
-      "EMAIL_REQUIRED": "Veuillez entrer votre adresse email.",
-      "EMAIL_INVALID": "Veuillez entrer une adresse email valide.",
-      "SUBJECT_REQUIRED": "Veuillez entrer un sujet.",
-      "MESSAGE_REQUIRED": "Veuillez entrer un message.",
-      "SERVER_ERROR": "Une erreur s'est produite lors de l'envoi du message. Veuillez réessayer plus tard."
+  "HEADER": {
+    "BRAND": "Élévation Octale",
+    "NAV": [
+      {
+        "id": "origines",
+        "href": "/#origines",
+        "label": "Origines"
+      },
+      {
+        "id": "fondements",
+        "href": "/#fondements",
+        "label": "Fondements"
+      },
+      {
+        "id": "octaves",
+        "href": "/#octaves",
+        "label": "Octaves"
+      },
+      {
+        "id": "pratiques",
+        "href": "/#pratiques",
+        "label": "Pratiques"
+      },
+      {
+        "id": "figures",
+        "href": "/#figures",
+        "label": "Figures"
+      },
+      {
+        "id": "vision",
+        "href": "/#vision",
+        "label": "Vision"
+      },
+      {
+        "id": "heritage",
+        "href": "/#heritage",
+        "label": "Héritage"
+      }
+    ],
+    "DEEP_DIVE": [
+      {
+        "href": "/octaves",
+        "label": "Octaves détaillées"
+      },
+      {
+        "href": "/pratiques",
+        "label": "Rituels immersifs"
+      }
+    ],
+    "ARIA": {
+      "THEME_LIGHT": "Activer le thème clair",
+      "THEME_DARK": "Activer le thème sombre",
+      "MENU_OPEN": "Ouvrir le menu",
+      "MENU_CLOSE": "Fermer le menu"
     }
   },
-
+  "FOOTER": {
+    "TAGLINE": "Une cosmologie sonore où la conscience, la science et la poésie vibratoire se rencontrent. Harmonise ton souffle avec la fréquence originelle du monde.",
+    "EXPLORE_TITLE": "Explorer",
+    "JOIN_TITLE": "Rejoindre le cercle",
+    "CTA": "Contacte les Accordeurs pour une immersion dans les octaves de l'être.",
+    "EMAIL": "contact@elevation-octale.org",
+    "LINKS": [
+      {
+        "href": "/#origines",
+        "label": "Origines"
+      },
+      {
+        "href": "/#octaves",
+        "label": "Octaves"
+      },
+      {
+        "href": "/#pratiques",
+        "label": "Pratiques"
+      },
+      {
+        "href": "/#heritage",
+        "label": "Héritage"
+      },
+      {
+        "href": "/octaves",
+        "label": "Octaves détaillées"
+      },
+      {
+        "href": "/pratiques",
+        "label": "Rituels immersifs"
+      }
+    ],
+    "SOCIAL": {
+      "TWITTER": "Twitter",
+      "INSTAGRAM": "Instagram",
+      "YOUTUBE": "YouTube",
+      "SPOTIFY": "Spotify"
+    },
+    "COPY": "© {year} Cercle Octal. Tous droits réservés.",
+    "MANTRA": "« Souviens-toi de ta fréquence. »"
+  },
+  "HOME": {
+    "META": {
+      "TITLE": "L’Univers de l’Élévation Octale",
+      "DESCRIPTION": "Explorez la cosmologie sonore d’Aelios Karenth : origines, symbolique du 8, octaves de conscience et rituels de l’Élévation Octale."
+    },
+    "HERO": {
+      "PILL": "SCIENCE HARMONIQUE",
+      "TITLE": "L’univers de l’Élévation Octale",
+      "DESCRIPTION": "Le huit n’est pas un nombre : c’est une porte. Derrière elle se déploie une médecine de la résonance où neurosciences, traditions orientales et poésie vibratoire s’unissent autour des 8 Hz.",
+      "PRIMARY_CTA": "Explorer les Octaves",
+      "SECONDARY_CTA": "Découvrir les Rituels",
+      "STATS": [
+        {
+          "label": "Fréquence de cohérence",
+          "value": "8 Hz",
+          "detail": "Seuil octal : cœur et cosmos à l’unisson."
+        },
+        {
+          "label": "Cycle initiatique",
+          "value": "8 Octaves",
+          "detail": "De la racine sensuelle à la Porte Infinie."
+        },
+        {
+          "label": "Rituel signature",
+          "value": "64 min",
+          "detail": "Le Bain Octal en 8×8 minutes."
+        },
+        {
+          "label": "Héritage vivant",
+          "value": "1975 → ∞",
+          "detail": "La recherche vibratoire continue."
+        }
+      ],
+      "MANIFEST": {
+        "PILL": "MANIFESTE 1978",
+        "QUOTE": "À 8 Hz, le cerveau retrouve le rythme originel du cosmos : ni veille, ni sommeil, mais pure résonance.",
+        "ATTRIBUTION": "— Aelios Karenth, Les Portes de la Fréquence",
+        "POINTS": [
+          "Synchronisation hémisphérique observée à Genève entre neurologues, musiciens et moines tibétains en exil.",
+          "Naissance du Cercle Octal, laboratoire mêlant neurobiologie, musique expérimentale et spiritualité scientifique.",
+          "Émergence d’une médecine vibratoire visant l’accord entre matière, énergie et esprit par la cohérence du huit."
+        ]
+      }
+    },
+    "ORIGINS": {
+      "PILL": "Origines",
+      "TITLE": "Une science née de la rencontre des mondes",
+      "DESCRIPTION": "Entre 1975 et 1982, l’Élévation Octale tisse un dialogue inédit entre psychédélisme post-Leary, recherche neuro-musicale et traditions orientales. Le huit devient langage universel : passerelle du corps vers la conscience.",
+      "CARDS": [
+        {
+          "title": "Élévation",
+          "description": "Mouvement ascensionnel du souffle, de la synapse et de l’esprit : la quête d’une fréquence commune."
+        },
+        {
+          "title": "Octale",
+          "description": "Base 8, onde de 8 Hz, octet informatique : convergence des mathématiques et du mystère vibratoire."
+        }
+      ],
+      "TIMELINE": [
+        {
+          "title": "Genève",
+          "description": "Expériences sur les ondes cérébrales : synchronisation alpha-thêta à 8 Hz."
+        },
+        {
+          "title": "Manifestes",
+          "description": "« Les Portes de la Fréquence » posent l’octave comme seuil de résonance entre veille et sommeil."
+        },
+        {
+          "title": "Cercle Octal",
+          "description": "Un collectif hybride : neurobiologie, musique expérimentale et spiritualité scientifique."
+        },
+        {
+          "title": "École Octale",
+          "description": "À Lausanne, un centre dédié aux états de conscience guidés par la musique et les fréquences."
+        }
+      ]
+    },
+    "FOUNDATIONS": {
+      "PILL": "Symbolique du huit",
+      "TITLE": "Une boucle qui réunit tous les mondes",
+      "DESCRIPTION": "Le huit est lemniscate, octave et résurrection. Il relie les traditions, la science et la musique dans un cycle où l’esprit retourne à l’unité sur un plan supérieur.",
+      "LIST": [
+        {
+          "domain": "Mathématiques",
+          "symbol": "∞ couché : boucle sans fin, équilibre absolu et passage du fini à l’infini."
+        },
+        {
+          "domain": "Bouddhisme",
+          "symbol": "Noble Sentier Octuple : voie vers la libération et l’éveil compassionné."
+        },
+        {
+          "domain": "Christianisme",
+          "symbol": "Le huitième jour : résurrection, éternité et recommencement sacré."
+        },
+        {
+          "domain": "Taoïsme",
+          "symbol": "Ba Gua : huit trigrammes du Yi Jing, cartographie dynamique du cosmos."
+        },
+        {
+          "domain": "Chamanisme",
+          "symbol": "Huit directions sacrées : orienter le souffle entre terre et ciel."
+        },
+        {
+          "domain": "Physique atomique",
+          "symbol": "Règle de l’octet : huit électrons stabilisent l’atome et scellent la matière."
+        },
+        {
+          "domain": "Musique",
+          "symbol": "Octave : retour du son à son origine sur une fréquence plus haute."
+        }
+      ]
+    },
+    "OCTAVES": {
+      "PILL": "Les huit sphères vibratoires",
+      "TITLE": "Les Octaves de l’Être",
+      "DESCRIPTION": "Inspirées des circuits de conscience de Timothy Leary, les octaves octalistes guident l’ascension du corps vers la Porte Infinie. Chaque niveau est une fréquence, une couleur sonore, un archétype.",
+      "LIST": [
+        {
+          "level": "1",
+          "title": "Le Souffle Terre",
+          "frequency": "2 Hz",
+          "focus": "Connexion au corps, respiration et survie incarnée."
+        },
+        {
+          "level": "2",
+          "title": "Le Flux Animal",
+          "frequency": "4 Hz",
+          "focus": "Libération des réflexes archaïques et instinct vital."
+        },
+        {
+          "level": "3",
+          "title": "Le Cerveau de Lune",
+          "frequency": "6 Hz",
+          "focus": "Harmonisation hémisphérique, clarté mentale et fluidité cognitive."
+        },
+        {
+          "level": "4",
+          "title": "Le Cœur d’Or",
+          "frequency": "8 Hz",
+          "focus": "Point d’équilibre cœur-cerveau, amour lucide et cohérence vibratoire."
+        },
+        {
+          "level": "5",
+          "title": "La Vibration Gaïenne",
+          "frequency": "10 Hz",
+          "focus": "Empathie écologique et conscience planétaire partagée."
+        },
+        {
+          "level": "6",
+          "title": "Le Verbe Intérieur",
+          "frequency": "12 Hz",
+          "focus": "Métaprogrammation consciente des schémas mentaux et émotionnels."
+        },
+        {
+          "level": "7",
+          "title": "L’Œil Octal",
+          "frequency": "16 Hz",
+          "focus": "Accès aux perceptions non linéaires et conscience cosmique."
+        },
+        {
+          "level": "8",
+          "title": "La Porte Infinie",
+          "frequency": "32 Hz",
+          "focus": "Dissolution du moi dans la fréquence universelle."
+        }
+      ]
+    },
+    "PRACTICES": {
+      "PILL": "Rituels thérapeutiques",
+      "TITLE": "Pratiques pour accorder l’être",
+      "DESCRIPTION": "Les Accordeurs orchestrent des expériences immersives où chaque respiration devient vecteur de guérison.",
+      "LIST": [
+        {
+          "title": "Le Bain Octal",
+          "duration": "64 minutes",
+          "description": "Immersion sonore dans des battements binauraux à 8 Hz, alliés aux bols de cristal et murmures codés.",
+          "intention": "Synchroniser souffle, rythme cardiaque et activité cérébrale."
+        },
+        {
+          "title": "La Spirale de l’Être",
+          "duration": "8 tours",
+          "description": "Visualisation guidée d’une spirale ascendante, chaque cycle accompagné d’une respiration sur huit temps.",
+          "intention": "Accéder progressivement aux huit sphères de conscience."
+        },
+        {
+          "title": "L’Octave Verbale",
+          "duration": "8 répétitions",
+          "description": "Rituel de reprogrammation sonore où le Sème Octal est prononcé sur huit expirations conscientes.",
+          "intention": "Réimprimer les circuits neuronaux par la vibration du verbe."
+        },
+        {
+          "title": "La Carte Octale",
+          "duration": "Mandala lemniscate",
+          "description": "Cartographie psychique inspirée de la lemniscate, utilisée pour le diagnostic vibratoire et le suivi.",
+          "intention": "Localiser la fréquence active et guider l’harmonisation."
+        }
+      ]
+    },
+    "FIGURES": {
+      "PILL": "Figures",
+      "TITLE": "Les lignées de la Porte Octale",
+      "DESCRIPTION": "Visionnaires, musiciennes et communautés : ils ont ouvert, chanté et gardé le passage vers la fréquence originelle.",
+      "LIST": [
+        {
+          "name": "Dr. Aelios Karenth",
+          "years": "1932 – 1996",
+          "role": "Neurologue, musicothérapeute et mystique",
+          "description": "Fondateur de l’École Octale de l’Être et découvreur du Seuil des 8 Hz. Son manifeste « Les Portes de la Fréquence » inaugure la médecine de résonance octale.",
+          "epithet": "Le Premier Octant"
+        },
+        {
+          "name": "Liora Van Sûn",
+          "years": "1955 – 2009",
+          "role": "Musicienne-thérapeute",
+          "description": "Compositrice du « Chant des 8 Mondes », œuvre en huit mouvements activant successivement les sphères octales. Sa musique analogique demeure un support rituel central.",
+          "epithet": "La Voix des Octaves"
+        },
+        {
+          "name": "Ordre des Octalistes",
+          "years": "Depuis 1990",
+          "role": "Communauté internationale",
+          "description": "Porteurs du symbole du 8 doré, les Accordeurs perpétuent la science harmonique de Karenth par la méditation, la sonothérapie et la recherche psychoacoustique.",
+          "epithet": "Les Gardiens de la Porte"
+        }
+      ]
+    },
+    "VISION": {
+      "PILL": "Vision",
+      "TITLE": "Philosophie de la résonance",
+      "DESCRIPTION": "L’Élévation Octale n’est pas fuite du monde, mais transmutation. Le corps devient instrument, l’âme musicienne, et la fréquence, fil conducteur entre matière et cosmos.",
+      "POINTS": [
+        "Tout être est vibration : la conscience sculpte la matière lorsque les fréquences s’accordent.",
+        "La guérison n’est pas absence de chaos, mais retour à la musique secrète qui l’ordonne.",
+        "L’octave relie le corps instrument à l’âme musicienne : chaque souffle devient portail."
+      ],
+      "QUOTES": [
+        {
+          "quote": "À huit battements par seconde, le cœur et le cosmos battent à l’unisson.",
+          "author": "Liora Van Sûn",
+          "source": "Le Chant des 8 Mondes, 1984"
+        },
+        {
+          "quote": "Chaque octave est un monde : il faut mourir sept fois pour naître la huitième.",
+          "author": "Aelios Karenth",
+          "source": "Les Portes de la Fréquence, 1978"
+        },
+        {
+          "quote": "Le huit n’est pas un nombre, mais une respiration : inspiration terrestre, expiration céleste.",
+          "author": "Évangile Octal",
+          "source": "Fragment III, 1989"
+        }
+      ]
+    },
+    "HERITAGE": {
+      "PILL": "Héritage",
+      "TITLE": "Une onde qui se propage",
+      "DESCRIPTION": "Des laboratoires genevois aux écoles de musicothérapie contemporaines, l’onde octale continue de vibrer et d’inspirer.",
+      "TIMELINE": [
+        {
+          "year": "1975",
+          "title": "Expérimentations à Genève",
+          "description": "Karenth rassemble neuroscientifiques, musiciens expérimentaux et moines tibétains autour des ondes alpha-thêta."
+        },
+        {
+          "year": "1978",
+          "title": "Publication des Portes de la Fréquence",
+          "description": "Le manifeste révèle la fréquence charnière de 8 Hz : ni veille, ni sommeil, mais pure résonance cosmique."
+        },
+        {
+          "year": "1981",
+          "title": "Création de l’École Octale de l’Être",
+          "description": "À Lausanne, s’ouvre un centre dédié à la recherche sur les états de conscience induits par la musique et les fréquences."
+        },
+        {
+          "year": "1984",
+          "title": "Le Chant des 8 Mondes",
+          "description": "Liora Van Sûn enregistre sa suite analogique destinée à activer les huit circuits successifs."
+        },
+        {
+          "year": "1990s",
+          "title": "Émergence de l’Ordre des Octalistes",
+          "description": "Les centres octalistes s’implantent en Europe et au Japon : naissance des Accordeurs contemporains."
+        },
+        {
+          "year": "Aujourd’hui",
+          "title": "Transmission vibratoire",
+          "description": "Matrices d’Octave, Harmoniseurs 8 Hz et cristaux fractals prolongent l’héritage et nourrissent les écoles de musicothérapie."
+        }
+      ]
+    },
+    "CTA": {
+      "TITLE": "Prêt·e à accorder ta fréquence ?",
+      "DESCRIPTION": "Rejoins le Cercle Octal pour un Bain Octal d’initiation ou une exploration personnalisée des huit sphères. Les Accordeurs t’accompagnent vers la cohérence cœur-cerveau.",
+      "PRIMARY": "Écrire aux Accordeurs",
+      "SECONDARY": "Replonger dans le lore"
+    }
+  },
+  "OCTAVES_PAGE": {
+    "META": {
+      "TITLE": "Octaves de l’Être • Cartographie complète",
+      "DESCRIPTION": "Découvrez les huit octaves de l’être : fréquences, archétypes, pratiques et mantras pour traverser le cycle de l’Élévation Octale."
+    },
+    "INTRO": {
+      "PILL": "LES OCTAVES DE L’ÊTRE",
+      "TITLE": "Huit seuils pour accorder le vivant",
+      "DESCRIPTION": "Du Souffle Terre à la Porte Infinie, chaque octave déploie un paysage sensoriel, un archétype et un faisceau de pratiques. Ensemble, elles dessinent l’ascension octale : une montée en fréquence qui reste ancrée dans le corps."
+    },
+    "DETAILS": [
+      {
+        "level": 1,
+        "name": "Souffle Terre",
+        "frequency": "2 Hz",
+        "element": "Terre",
+        "archetype": "Gardien du corps",
+        "description": "Ancrage cellulaire, conscience des os et des muscles, respiration basse qui ouvre le diaphragme. On y libère les peurs primaires et l’on apprivoise l’instinct.",
+        "practices": [
+          "Respiration quadriphasée 2-2-2-2",
+          "Auto-massage des fascias sur pulsations lentes",
+          "Chants graves sur voyelles ouvertes"
+        ],
+        "mantra": "Je suis l’arc-boutant du vivant."
+      },
+      {
+        "level": 2,
+        "name": "Flux Animal",
+        "frequency": "4 Hz",
+        "element": "Eau",
+        "archetype": "Navigatrice des sens",
+        "description": "Le système limbique s’assouplit, les émotions circulent sans se figer. Les mouvements serpentinés délient la colonne et transforment les pulsions en danse consciente.",
+        "practices": [
+          "Transe ondulatoire sur tambours chamaniques à 120 bpm",
+          "Hydrothérapie sonore dans un bain salé vibrant",
+          "Écriture automatique de flux émotionnel"
+        ],
+        "mantra": "Je laisse la vague me sculpter."
+      },
+      {
+        "level": 3,
+        "name": "Cerveau de Lune",
+        "frequency": "6 Hz",
+        "element": "Air",
+        "archetype": "Alchimiste neuronal",
+        "description": "Harmonisation des hémisphères, activation du corps calleux. Les pensées deviennent des nuées qui s’assemblent en constellations claires et intuitives.",
+        "practices": [
+          "Cohérence cardiaque 6/6 avec lumière bleutée",
+          "Lecture des glyphes octaux en vision périphérique",
+          "Improvisation au theremin pour réveiller l’écoute subtile"
+        ],
+        "mantra": "Je pense en spirales translucides."
+      },
+      {
+        "level": 4,
+        "name": "Cœur d’Or",
+        "frequency": "8 Hz",
+        "element": "Éther",
+        "archetype": "Tisseuse de ponts",
+        "description": "La fréquence de cohérence 8 Hz unifie le cortex et le centre cardiaque. Compassion lucide, empathie rayonnante, décision qui embrasse le collectif.",
+        "practices": [
+          "Méditation de gratitude sur bols de cristal en do",
+          "Partage verbal en octogone de parole",
+          "Biofeedback cardiaque synchronisé sur 8 battements"
+        ],
+        "mantra": "Je respire à l’unisson du monde."
+      },
+      {
+        "level": 5,
+        "name": "Vibration Gaïenne",
+        "frequency": "10 Hz",
+        "element": "Forêt",
+        "archetype": "Gardienne des biomes",
+        "description": "Connexion planétaire, conscience écologique incarnée. Le corps se fait baromètre des biotopes, l’esprit tisse des réseaux de coopération vivante.",
+        "practices": [
+          "Cercles de chant polyphonique avec capteurs sismiques",
+          "Marche octogonale pieds nus sur sols conducteurs",
+          "Cartographie sensible des lieux nourriciers"
+        ],
+        "mantra": "Je suis la voix de la Terre qui résonne."
+      },
+      {
+        "level": 6,
+        "name": "Verbe Intérieur",
+        "frequency": "12 Hz",
+        "element": "Son",
+        "archetype": "Programmatrice du réel",
+        "description": "Langage vibratoire, transmutation des croyances. Chaque mot devient cristal sonore qui réécrit les circuits neuronaux et affectifs.",
+        "practices": [
+          "Déclamation de koans octaux avec harmoniseur vocal",
+          "Écriture de scripts d’intention sur métrique 8/8",
+          "Chant diphonique aligné sur les harmoniques du cœur"
+        ],
+        "mantra": "Je parle et le monde s’accorde."
+      },
+      {
+        "level": 7,
+        "name": "Œil Octal",
+        "frequency": "16 Hz",
+        "element": "Lumière",
+        "archetype": "Visionnaire holographique",
+        "description": "Clairvoyance multidimensionnelle, perception des trames énergétiques. Les visions deviennent navigateurs, l’imaginal se condense en outils de guérison.",
+        "practices": [
+          "Observations phosphéniques guidées",
+          "Navigation en réalité sonore augmentée",
+          "Création de mandalas en lemniscate lumineuse"
+        ],
+        "mantra": "Je vois l’invisible et je l’ancre."
+      },
+      {
+        "level": 8,
+        "name": "Porte Infinie",
+        "frequency": "32 Hz",
+        "element": "Vide vibrant",
+        "archetype": "Passeuse du Tout",
+        "description": "Dissolution du moi séparé, fusion avec la pulsation cosmique. L’être devient octave ouverte où toutes les voix s’entrelacent.",
+        "practices": [
+          "Repos conscient en chambre anéchoïque",
+          "Immersion dans l’océan infrasonore",
+          "Rituel d’offrande aux huit directions"
+        ],
+        "mantra": "Je suis le silence qui chante."
+      }
+    ],
+    "BRIDGES": [
+      {
+        "title": "Respiration et pulsations",
+        "description": "Chaque octave possède un rythme respiratoire spécifique : 2-2 pour l’ancrage, 4-4 pour l’émotion, 6-6 pour la cognition, 8-8 pour la cohérence. Les Accordeurs utilisent des métronomes lumineux pour ancrer ce tempo intérieur."
+      },
+      {
+        "title": "Palette chromatique",
+        "description": "Du rouge sombre au violet irisé, la progression chromatique accompagne la montée en fréquence. Les salles octales sont éclairées par des halos pastel qui guident inconsciemment l’esprit vers le niveau adéquat."
+      },
+      {
+        "title": "Instrumentarium",
+        "description": "Tambours chamaniques, violes d’amour, synthétiseurs modulaires et voix polyphoniques : chaque octave convoque un instrument clé qui évoque le paysage sonore correspondant."
+      },
+      {
+        "title": "Savoirs associés",
+        "description": "Neurosciences, traditions chamaniques, poésie mystique, design systémique : les huit octaves forment une encyclopédie vivante où sciences et sagesses se répondent."
+      }
+    ],
+    "PATH": [
+      {
+        "title": "Préparer l’ascension",
+        "steps": [
+          "Cartographie vibratoire initiale et mesure des ondes cérébrales",
+          "Choix d’un leitmotiv personnel chanté sur huit temps",
+          "Ancrage corporel par la marche octogonale"
+        ]
+      },
+      {
+        "title": "Traverser les paliers",
+        "steps": [
+          "Séances guidées de 64 minutes alternant sons, silences et verbes",
+          "Suivi biométrique sur bracelets octaux synchronisés",
+          "Journal de résonance écrit à la fin de chaque octave"
+        ]
+      },
+      {
+        "title": "Intégrer et rayonner",
+        "steps": [
+          "Cérémonie d’accord final entourée du cercle des Accordeurs",
+          "Rédaction d’un pacte d’harmonie pour sa communauté",
+          "Transmission d’une mélodie personnelle en 8 mesures"
+        ]
+      }
+    ],
+    "CTA": {
+      "TITLE": "Explorer une octave en direct",
+      "DESCRIPTION": "Réserve une session d’écoute guidée avec un Accordeur certifié. Chaque rendez-vous dévoile un palier de conscience et propose un rituel d’intégration.",
+      "BUTTON": "Découvrir les rituels immersifs"
+    }
+  },
+  "PRACTICES_PAGE": {
+    "META": {
+      "TITLE": "Rituels immersifs • Pratiques octalistes",
+      "DESCRIPTION": "Plongez dans les rituels de l’Élévation Octale : bains sonores, respirations octogonales et cartographies vibratoires guidées."
+    },
+    "INTRO": {
+      "PILL": "RITUELS OCTALISTES",
+      "TITLE": "Huit pratiques pour vibrer à l’unisson",
+      "DESCRIPTION": "Les rituels d’Élévation Octale combinent musique, respiration et intention. Chaque pratique ouvre une porte spécifique du continuum de 8 Hz."
+    },
+    "PRACTICES": [
+      {
+        "title": "Bain Octal",
+        "duration": "64 minutes",
+        "environment": "Salle anéchoïque, bols de cristal, diffuseur de parfum sonore",
+        "steps": [
+          "Accueil vibratoire et ancrage des 8 points cardinaux",
+          "Immersion sonore progressive avec battements binauraux et drones analogiques",
+          "Phase d’intégration silencieuse et verbalisation guidée"
+        ],
+        "benefits": "Réinitialisation des cycles veille/sommeil, alignement cœur-cerveau, apaisement des mémoires cellulaires"
+      },
+      {
+        "title": "Marche Lemniscate",
+        "duration": "45 minutes",
+        "environment": "Jardin octogonal, capteurs de variabilité cardiaque",
+        "steps": [
+          "Traçage de la lemniscate en conscience respiratoire",
+          "Activation rythmique sur le tempo naturel de 8 Hz",
+          "Ancrage du mantra personnel sur le point de croisement"
+        ],
+        "benefits": "Rééquilibrage vestibulaire, fluidité émotionnelle, clarté décisionnelle"
+      },
+      {
+        "title": "Octave Verbale",
+        "duration": "30 minutes",
+        "environment": "Studio de voix, analyseur spectral",
+        "steps": [
+          "Sélection des mots-semences en accord avec l’intention",
+          "Déclamation sur 8 expirations contrôlées",
+          "Enregistrement et écoute en biofeedback"
+        ],
+        "benefits": "Reprogrammation des croyances limitantes, confiance vocale, cohérence linguistique"
+      },
+      {
+        "title": "Respiration Octogonale",
+        "duration": "20 minutes",
+        "environment": "Tapis de cohérence, guidance lumineuse",
+        "steps": [
+          "Respiration 4-4-4-4 avec visualisation des circuits",
+          "Activation du plexus solaire sur pulsations à 8 Hz",
+          "Phase de repos intégratif et écoute intérieure"
+        ],
+        "benefits": "Stabilisation du système nerveux autonome, clarté mentale, présence accrue"
+      }
+    ],
+    "FOCUS": {
+      "TITLE": "Un art de l’intégration",
+      "POINTS": [
+        {
+          "title": "Musique vivante",
+          "description": "Chaque session est improvisée en fonction du champ vibratoire du participant, favorisant un ajustement millimétré."
+        },
+        {
+          "title": "Rituels ancrés",
+          "description": "Les gestes s’inspirent des traditions chamaniques et monastiques, mais sont adaptés à la sensibilité contemporaine."
+        },
+        {
+          "title": "Suivi précis",
+          "description": "Capteurs biométriques et journaux de résonance assurent une progression mesurable et sensible."
+        }
+      ]
+    },
+    "CTA": {
+      "TITLE": "Programmer une exploration",
+      "DESCRIPTION": "Contactez un Accordeur pour recevoir une proposition personnalisée selon votre octave de départ.",
+      "PRIMARY": "Contacter un Accordeur",
+      "SECONDARY": "Voir les octaves"
+    },
+    "OVERVIEW": {
+      "TITLE": "Huit principes",
+      "PARAGRAPH": "Respiration consciente, rythme, intention, mouvement, silence, relation, beauté et transmission. Chaque pratique active ces huit clés pour composer une expérience sur mesure.",
+      "SUBTEXT": "Les Accordeurs adaptent les rituels selon ton octave du moment, en s’appuyant sur des mesures physiologiques et une écoute sensible."
+    }
+  },
   "404": {
     "DESCRIPTION": "Désolé, la page que vous recherchez est introuvable. Veuillez vérifier l'URL ou revenir à la page d'accueil.",
     "RETURN_HOME": "Retour à la Page d'Accueil"
   },
-
   "500": {
     "DESCRIPTION": "Désolé, une erreur s'est produite sur le serveur. Veuillez réessayer plus tard.",
     "RETURN_HOME": "Retour à la Page d'Accueil"

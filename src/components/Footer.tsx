@@ -1,19 +1,25 @@
 import Link from "next/link";
+import { useMemo } from "react";
 import { FaInstagram, FaSpotify, FaTwitter, FaYoutube } from "react-icons/fa";
+import { useTranslations } from "use-intl";
 import { useTheme } from "./ThemeProvider";
 
-const footerLinks = [
-  { label: "Origines", href: "/#origines" },
-  { label: "Octaves", href: "/#octaves" },
-  { label: "Pratiques", href: "/#pratiques" },
-  { label: "Héritage", href: "/#heritage" },
-  { label: "Octaves détaillées", href: "/octaves" },
-  { label: "Rituels immersifs", href: "/pratiques" },
-];
+type FooterLink = {
+  href: string;
+  label: string;
+};
 
 const Footer = () => {
   const { theme } = useTheme();
   const isDark = theme === "dark";
+  const t = useTranslations("FOOTER");
+  const headerT = useTranslations("HEADER");
+  const footerLinks = useMemo(
+    () => t.raw("LINKS") as FooterLink[],
+    [t],
+  );
+  const social = t.raw("SOCIAL") as Record<string, string>;
+  const currentYear = new Date().getFullYear();
   return (
     <footer
       className={`border-t transition-colors duration-700 ${
@@ -27,15 +33,14 @@ const Footer = () => {
               isDark ? "text-emerald-300" : "text-[color:var(--oe-brand)]"
             }`}
           >
-            Élévation Octale
+            {headerT("BRAND")}
           </p>
           <p
             className={`mt-4 text-sm transition-colors duration-300 ${
               isDark ? "text-slate-300" : "text-[color:var(--oe-text-secondary)]"
             }`}
           >
-            Une cosmologie sonore où la conscience, la science et la poésie vibratoire se rencontrent.
-            Harmonise ton souffle avec la fréquence originelle du monde.
+            {t("TAGLINE")}
           </p>
         </div>
         <div>
@@ -44,7 +49,7 @@ const Footer = () => {
               isDark ? "text-slate-400" : "text-[color:var(--oe-text-secondary)]"
             }`}
           >
-            Explorer
+            {t("EXPLORE_TITLE")}
           </h3>
           <nav className="mt-4 flex flex-col gap-2 text-sm">
             {footerLinks.map((link) => (
@@ -68,14 +73,14 @@ const Footer = () => {
               isDark ? "text-slate-400" : "text-[color:var(--oe-text-secondary)]"
             }`}
           >
-            Rejoindre le cercle
+            {t("JOIN_TITLE")}
           </h3>
           <p
             className={`mt-4 text-sm transition-colors duration-300 ${
               isDark ? "text-slate-300" : "text-[color:var(--oe-text-secondary)]"
             }`}
           >
-            Contacte les Accordeurs pour une immersion dans les octaves de l&apos;être.
+            {t("CTA")}
           </p>
           <a
             href="mailto:contact@elevation-octale.org"
@@ -85,7 +90,7 @@ const Footer = () => {
                 : "border-[rgba(173,186,255,0.5)] text-[color:var(--oe-brand)] hover:border-[rgba(120,149,255,0.7)] hover:bg-white"
             }`}
           >
-            contact@elevation-octale.org
+            {t("EMAIL")}
           </a>
           <div
             className={`mt-6 flex items-center gap-4 text-lg transition-colors duration-300 ${
@@ -94,7 +99,7 @@ const Footer = () => {
           >
             <a
               href="https://twitter.com"
-              aria-label="Twitter"
+              aria-label={social.TWITTER}
               className={`transition-colors duration-300 ${
                 isDark ? "hover:text-emerald-300" : "hover:text-[color:var(--oe-brand)]"
               }`}
@@ -105,7 +110,7 @@ const Footer = () => {
             </a>
             <a
               href="https://instagram.com"
-              aria-label="Instagram"
+              aria-label={social.INSTAGRAM}
               className={`transition-colors duration-300 ${
                 isDark ? "hover:text-emerald-300" : "hover:text-[color:var(--oe-brand)]"
               }`}
@@ -116,7 +121,7 @@ const Footer = () => {
             </a>
             <a
               href="https://youtube.com"
-              aria-label="YouTube"
+              aria-label={social.YOUTUBE}
               className={`transition-colors duration-300 ${
                 isDark ? "hover:text-emerald-300" : "hover:text-[color:var(--oe-brand)]"
               }`}
@@ -127,7 +132,7 @@ const Footer = () => {
             </a>
             <a
               href="https://spotify.com"
-              aria-label="Spotify"
+              aria-label={social.SPOTIFY}
               className={`transition-colors duration-300 ${
                 isDark ? "hover:text-emerald-300" : "hover:text-[color:var(--oe-brand)]"
               }`}
@@ -149,8 +154,8 @@ const Footer = () => {
             isDark ? "text-slate-400" : "text-[color:var(--oe-text-secondary)]"
           }`}
         >
-          <p>© {new Date().getFullYear()} Cercle Octal. Tous droits réservés.</p>
-          <p>“Souviens-toi de ta fréquence.”</p>
+          <p>{t("COPY", { year: currentYear })}</p>
+          <p>{t("MANTRA")}</p>
         </div>
       </div>
     </footer>

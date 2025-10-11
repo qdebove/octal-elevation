@@ -1,29 +1,31 @@
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { HiOutlineMenu, HiOutlineX } from "react-icons/hi";
 import { FiMoon, FiSun } from "react-icons/fi";
 import { useRouter } from "next/router";
+import { useTranslations } from "use-intl";
 import { useTheme } from "./ThemeProvider";
 
-const navItems = [
-  { label: "Origines", href: "/#origines", id: "origines" },
-  { label: "Fondements", href: "/#fondements", id: "fondements" },
-  { label: "Octaves", href: "/#octaves", id: "octaves" },
-  { label: "Pratiques", href: "/#pratiques", id: "pratiques" },
-  { label: "Figures", href: "/#figures", id: "figures" },
-  { label: "Vision", href: "/#vision", id: "vision" },
-  { label: "Héritage", href: "/#heritage", id: "heritage" },
-];
+type NavItem = {
+  id: string;
+  href: string;
+  label: string;
+};
 
-const deepDiveLinks = [
-  { label: "Octaves détaillées", href: "/octaves" },
-  { label: "Rituels immersifs", href: "/pratiques" },
-];
+type DeepLink = {
+  href: string;
+  label: string;
+};
 
 const Header = () => {
   const { theme, toggleTheme } = useTheme();
   const isDark = theme === "dark";
-  const [activeSection, setActiveSection] = useState<string>(navItems[0].id);
+  const t = useTranslations("HEADER");
+  const navItems = useMemo(() => t.raw("NAV") as NavItem[], [t]);
+  const deepDiveLinks = useMemo(() => t.raw("DEEP_DIVE") as DeepLink[], [t]);
+  const [activeSection, setActiveSection] = useState<string>(
+    navItems[0]?.id ?? "origines",
+  );
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const router = useRouter();
@@ -75,7 +77,13 @@ const Header = () => {
     return () => {
       observers.forEach((observer) => observer.disconnect());
     };
-  }, [router.pathname]);
+  }, [navItems, router.pathname]);
+
+  useEffect(() => {
+    if (navItems[0]) {
+      setActiveSection(navItems[0].id);
+    }
+  }, [navItems]);
 
   const handleNavClick = () => {
     setIsMenuOpen(false);
@@ -100,7 +108,7 @@ const Header = () => {
             isDark ? "text-emerald-300" : "text-[color:var(--oe-brand)]"
           }`}
         >
-          Élévation Octale
+          {t("BRAND")}
         </Link>
         <nav className="hidden items-center gap-2 md:flex">
           {navItems.map((item) => (
@@ -141,7 +149,9 @@ const Header = () => {
                 ? "border-white/15 bg-black/20 text-emerald-200 hover:border-emerald-400 hover:text-emerald-200"
                 : "border-[rgba(173,186,255,0.6)] bg-white/60 text-[color:var(--oe-brand)] hover:border-[rgba(120,149,255,0.8)]"
             }`}
-            aria-label={isDark ? "Activer le thème clair" : "Activer le thème sombre"}
+            aria-label={
+              isDark ? t("ARIA.THEME_LIGHT") : t("ARIA.THEME_DARK")
+            }
           >
             {isDark ? <FiSun /> : <FiMoon />}
           </button>
@@ -153,7 +163,7 @@ const Header = () => {
               ? "border-white/10 text-slate-200 hover:border-emerald-400 hover:text-emerald-200"
               : "border-[rgba(173,186,255,0.6)] text-[color:var(--oe-text-primary)] hover:border-[rgba(120,149,255,0.8)] hover:text-[color:var(--oe-brand)]"
           }`}
-          aria-label="Ouvrir le menu"
+          aria-label={isMenuOpen ? t("ARIA.MENU_CLOSE") : t("ARIA.MENU_OPEN")}
           onClick={() => setIsMenuOpen((open) => !open)}
         >
           {isMenuOpen ? <HiOutlineX size={20} /> : <HiOutlineMenu size={22} />}
