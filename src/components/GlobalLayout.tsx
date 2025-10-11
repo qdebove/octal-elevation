@@ -21,15 +21,15 @@ export default function GlobalLayout({ children }: LayoutProps) {
         <div
           className={`absolute -left-20 top-[-10rem] h-[32rem] w-[32rem] rounded-full blur-3xl transition-all duration-1000 ${
             isDark
-              ? "bg-emerald-500/20 animate-pulse-wave"
-              : "bg-[radial-gradient(circle,_rgba(255,200,200,0.45),_rgba(255,255,255,0))] animate-eight-loop"
+              ? "bg-emerald-500/20"
+              : "bg-[radial-gradient(circle,_rgba(255,200,200,0.45),_rgba(255,255,255,0))]"
           }`}
         />
         <div
           className={`absolute bottom-[-12rem] right-[-10rem] h-[28rem] w-[28rem] rounded-full blur-3xl transition-all duration-1000 ${
             isDark
-              ? "bg-cyan-500/10 animate-float-slow"
-              : "bg-[radial-gradient(circle,_rgba(202,219,255,0.6),_rgba(255,255,255,0))] animate-float-slow"
+              ? "bg-cyan-500/10"
+              : "bg-[radial-gradient(circle,_rgba(202,219,255,0.6),_rgba(255,255,255,0))]"
           }`}
         />
         <div

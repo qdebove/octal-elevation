@@ -166,46 +166,14 @@ html {
   }
 }
 
-@keyframes pulse-wave {
-  0%,
-  100% {
-    opacity: 0.5;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.85;
-    transform: scale(1.1);
-  }
+.in-view-fade {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition: opacity 450ms ease-out, transform 450ms ease-out;
+  will-change: opacity, transform;
 }
 
-@keyframes float-slow {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-  50% {
-    transform: translate3d(0, -12px, 0);
-  }
-}
-
-@keyframes eight-loop {
-  0%,
-  100% {
-    transform: rotate(-4deg) scale(1);
-  }
-  50% {
-    transform: rotate(4deg) scale(1.08);
-  }
-}
-
-.animate-pulse-wave {
-  animation: pulse-wave 12s ease-in-out infinite;
-}
-
-.animate-float-slow {
-  animation: float-slow 14s ease-in-out infinite;
-}
-
-.animate-eight-loop {
-  animation: eight-loop 18s ease-in-out infinite;
+.in-view-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
 }
