@@ -1,4 +1,5 @@
 import Layout from "@/components/GlobalLayout";
+import { ThemeProvider } from "@/components/ThemeProvider";
 import type { AppProps } from "next/app";
 import Head from "next/head";
 import type { AbstractIntlMessages } from "next-intl";
@@ -23,9 +24,11 @@ function MyApp({ Component, pageProps }: AppProps<IntlPageProps>) {
           <meta name="viewport" content="width=device-width, initial-scale=1" />
           <meta name="theme-color" content="#030712" />
         </Head>
-        <Layout>
-          <Component {...(pageProps as AppProps["pageProps"])} />
-        </Layout>
+        <ThemeProvider>
+          <Layout>
+            <Component {...(pageProps as AppProps["pageProps"])} />
+          </Layout>
+        </ThemeProvider>
       </div>
     </IntlProvider>
   );
