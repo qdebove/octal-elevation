@@ -1,36 +1,35 @@
-import GlobalLayout from "@/components/GlobalLayout";
-import { Analytics } from "@vercel/analytics/react";
-import { NextIntlClientProvider } from "next-intl";
+import Layout from "@/components/GlobalLayout";
 import type { AppProps } from "next/app";
-import { useRouter } from "next/router";
-import { useEffect, useMemo, useState } from "react";
+import { Cormorant_Garamond, Manrope } from "next/font/google";
+import Head from "next/head";
 import "../styles/globals.css";
 
+const display = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-display",
+});
+
+const sans = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-sans",
+});
+
 function MyApp({ Component, pageProps }: AppProps) {
-  const router = useRouter();
-  const [locale, setLocale] = useState<string>("en");
-
-  useEffect(() => {
-    if (router.isReady) {
-      setLocale(router.locale || "en");
-    }
-  }, [router.locale, router.isReady]);
-
-  const timezone = useMemo(() => {
-    return Intl.DateTimeFormat().resolvedOptions().timeZone;
-  }, []);
-
   return (
-    <NextIntlClientProvider
-      locale={locale}
-      messages={pageProps.messages}
-      timeZone={timezone}
-    >
-      <GlobalLayout>
+    <div className={`${sans.variable} ${display.variable} antialiased`}> 
+      <Head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+          name="theme-color"
+          content="#030712"
+        />
+      </Head>
+      <Layout>
         <Component {...pageProps} />
-        <Analytics />
-      </GlobalLayout>
-    </NextIntlClientProvider>
+      </Layout>
+    </div>
   );
 }
 
