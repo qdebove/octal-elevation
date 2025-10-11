@@ -555,3 +555,12 @@ export default function Home() {
     </>
   );
 }
+
+export async function getStaticProps(context: { locale: string }) {
+  return {
+    props: {
+      messages: (await import(`../../messages/${context.locale}.json`)).default,
+      locale: context.locale,
+    },
+  };
+}
